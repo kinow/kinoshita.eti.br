@@ -14,7 +14,7 @@ of May still open for submission, I decided to give it a go and try this new ver
 an artwork to for the challenge. The topic of this month's challenge is **Home**.
 
 My submission was [Santos Dumont's house in Petropolis, Rio de Janeiro](https://www.google.co.nz/maps/place/Casa+de+Santos+Dumont/@-22.5103512,-43.1864205,17z/data=!3m1!4b1!4m5!3m4!1s0x70145eaee05ea9b:0x33f52a8860f58db9!8m2!3d-22.5103562!4d-43.1842318), called
-[*Encantada*]((https://en.wikipedia.org/wiki/Alberto_Santos-Dumont#A_Encantada)).
+[*Encantada*](https://en.wikipedia.org/wiki/Alberto_Santos-Dumont#A_Encantada).
 
 {{< showimage
   image="side-by-side.jpg"
@@ -33,7 +33,7 @@ keep some of his inventions nearby, and work on other projects. It was a space t
 creative!
 
 I started by preparing the canvas with the original image and an onion layer, and then traced
-the lineart. I used [David Revoy's brushes](https://www.davidrevoy.com/article340/krita-4-0-brushes).
+the line art. I used [David Revoy's brushes](https://www.davidrevoy.com/article340/krita-4-0-brushes).
 They are great! And used the built-in chalk brush for most of the colours.
 
 I enjoy line art much more than colours, but for the monthly challenge, I tried to use
@@ -54,7 +54,7 @@ Below a few more screenshots. If you are interested, submit your artwork to the 
 challenge too! Or if you are not using Krita yet, spend some time using it to compare
 with other editors.
 
-I am sure you will be glad with the results.
+I am sure you will be glad about the results.
 
 {{< showimage
   image="Screenshot_2018-05-12_23-16-21.png"
@@ -96,7 +96,7 @@ Oh! I also need to find some more time another day to try the newly released
 
 &hearts; Open Source
 
-*Trivia #1: I grew up on the North of Sao Paulo city, near an important avenue called Dumont Vilares.
+*Trivia #1: I grew up on the North of São Paulo city, near an important avenue called Dumont Vilares.
 It gets this name after Lu&iacute;s Dumont Vilares, main name of Atlas Elevators, and brother of
 Santos Dumont. Very few people are aware that this avenue is related to the inventor.*
 

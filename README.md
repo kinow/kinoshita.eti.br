@@ -10,7 +10,7 @@ nor cookies.
 It is tested for accessibility, and contains Schema.org and Open Graph data
 for semantic web integration.
 
-Search provided by [DuckDockGo](https://duckduckgo.com/). No affiliated links.
+Search provided by [DuckDuckGo](https://duckduckgo.com/). No affiliated links.
 
 ## Building
 
