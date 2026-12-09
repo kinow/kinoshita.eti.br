@@ -111,7 +111,7 @@ def create_travel_map(filename, countries_list, units_list):
 
 
 # Map 1
-map_1_countries = {"ARG", "AUS", "BEL", "BRA", "DEU", "ESP", "FJI", "FRA", "IRL", "ITA", "JPN", "NLD", "NZL", "PRT", "USA", "ZAF"}
+map_1_countries = {"ARG", "AUS", "BEL", "BRA", "DEU", "ESP", "FJI", "FRA", "IND", "IRL", "ITA", "JPN", "NLD", "NZL", "PRT", "USA", "ZAF"}
 map1_units = {"England", "Northern Ireland"}
 
 # Map 2

@@ -204,7 +204,8 @@ map_1_comunidades = {
     "Comunidad de Madrid",
     "Comunidad Valenciana",
     "Cataluña",
-    "Andalucía"
+    "Andalucía",
+    "Galicia",
 }
 
 map_1_cities = {
@@ -227,6 +228,8 @@ map_1_cities = {
     ("Granada", "Andalucía"),
     ("Cordoba", "Andalucía"),
     ("Sevilla", "Andalucía"),
+    ("A Coruña", "Galicia"),
+    ("Santiago de Compostela", "Galicia")
 }
 
 # Map 2
