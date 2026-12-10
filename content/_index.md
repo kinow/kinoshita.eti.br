@@ -69,6 +69,10 @@ Get in touch if you would like to discuss a project related to computer
 programming and, or, arts.
 
 - [Curriculum Vitae](cv.pdf) (PDF)
+- [Software that I use](/about/software/)
+
+External links:
+
 - [ORCID](https://orcid.org/0000-0001-8250-4074)
 - [iNaturalist](https://www.inaturalist.org/people/201141)
 
