@@ -73,7 +73,7 @@ html {
     --img-filter: invert(0.865); } }
 
 html {
-  font-family: "Source Serif Pro", "Iowan Old Style", "Apple Garamond", "Palatino Linotype", "georgia", "Times New Roman", "Droid Serif", Times, serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+  font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
   font-size: 1rem;
   color: var(--foreground-color);
   background-color: var(--background-color); }
@@ -88,7 +88,7 @@ html {
       padding: 0 0.2rem; }
   html h1, html h2, html h3, html h4, html h5, html h6 {
     margin: 0 0 1rem 0;
-    font-family: Ubuntu, "Trebuchet MS", Verdana, sans-serif; }
+    font-family: "Ubuntu Sans", Ubuntu, "Trebuchet MS", Verdana, sans-serif; }
   html figure, html pre {
     margin: 1rem 0; }
   html code {
@@ -98,48 +98,62 @@ html {
 /* typography */
 /* colors */
 /* typography */
-nav#nav {
-  min-width: 400px;
-  overflow: hidden;
-  display: block; }
-  nav#nav ul {
-    font-family: Ubuntu, "Trebuchet MS", Verdana, sans-serif;
-    list-style: none;
-    margin: 0.25rem 0 0 0;
-    padding: 0; }
-    nav#nav ul li {
-      display: inline-block;
-      margin: 0;
-      padding: 0; }
-      nav#nav ul li:first-of-type {
-        margin: 0; }
-      nav#nav ul li:last-of-type {
-        margin: 0; }
-      nav#nav ul li a, nav#nav ul li a:visited, nav#nav ul li a:active {
+header[role="banner"] {
+  position: relative;
+  padding-bottom: 0; }
+  header[role="banner"] nav#nav {
+    min-width: 400px;
+    overflow: visible;
+    display: block; }
+    header[role="banner"] nav#nav ul {
+      font-family: "Ubuntu Sans", Ubuntu, "Trebuchet MS", Verdana, sans-serif;
+      list-style: none;
+      margin: 0.25rem 0 0 0;
+      padding: 0;
+      position: relative; }
+      header[role="banner"] nav#nav ul li {
         display: inline-block;
-        position: relative;
-        padding: 0.5rem 1rem;
-        color: var(--menu-text-color);
-        text-decoration: none; }
-        nav#nav ul li a.active, nav#nav ul li a:visited.active, nav#nav ul li a:active.active {
-          background-color: var(--background-color);
-          color: var(--foreground-color); }
-        nav#nav ul li a:hover:after, nav#nav ul li a:visited:hover:after, nav#nav ul li a:active:hover:after {
-          content: '';
-          position: absolute;
-          left: 0;
-          right: 0;
-          bottom: 0;
-          margin: 0 auto;
-          width: 0;
-          height: 0;
-          border-bottom: 0.5rem solid var(--background-color);
-          border-left: 0.5rem solid transparent;
-          border-right: 0.5rem solid transparent; }
+        margin: 0;
+        padding: 0; }
+        header[role="banner"] nav#nav ul li:first-of-type {
+          margin: 0; }
+        header[role="banner"] nav#nav ul li:last-of-type {
+          margin: 0; }
+        header[role="banner"] nav#nav ul li a, header[role="banner"] nav#nav ul li a:visited, header[role="banner"] nav#nav ul li a:active {
+          display: inline-block;
+          position: relative;
+          padding: 0.5rem 1rem;
+          color: var(--menu-text-color);
+          text-decoration: none; }
+          header[role="banner"] nav#nav ul li a.active, header[role="banner"] nav#nav ul li a:visited.active, header[role="banner"] nav#nav ul li a:active.active {
+            background-color: var(--background-color);
+            color: var(--foreground-color); }
+          header[role="banner"] nav#nav ul li a:hover:after, header[role="banner"] nav#nav ul li a:visited:hover:after, header[role="banner"] nav#nav ul li a:active:hover:after {
+            content: '';
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            margin: 0 auto;
+            width: 0;
+            height: 0;
+            border-bottom: 0.5rem solid var(--background-color);
+            border-left: 0.5rem solid transparent;
+            border-right: 0.5rem solid transparent; }
+      header[role="banner"] nav#nav ul li.brand {
+        position: absolute;
+        right: 0;
+        bottom: -0.10rem;
+        margin: 0;
+        padding: 0; }
+        header[role="banner"] nav#nav ul li.brand svg {
+          display: block;
+          width: 10rem;
+          height: auto; }
 
 header {
   background-color: var(--header-background-color);
-  font-family: Ubuntu, "Trebuchet MS", Verdana, sans-serif;
+  font-family: "Ubuntu Sans", Ubuntu, "Trebuchet MS", Verdana, sans-serif;
   padding: 10px 0 0 0 !important;
   overflow-x: auto; }
 
@@ -149,7 +163,7 @@ header {
  * Original source: https://ryanmulligan.dev/blog/layout-breakouts/
  */
 .content {
-  font-family: "Source Serif Pro", "Iowan Old Style", "Apple Garamond", "Palatino Linotype", "georgia", "Times New Roman", "Droid Serif", Times, serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+  font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
   --gap: clamp(1rem, 6vw, 3rem);
   --full: minmax(var(--gap), 1fr);
   --content: min(100ch, 100% - var(--gap) * 2);
@@ -166,6 +180,16 @@ header {
 
 .feature, article.content .highlight, main.content .highlight {
   grid-column: feature; }
+
+.inset {
+  grid-column: content;
+  width: 75%;
+  justify-self: center; }
+
+.narrow {
+  grid-column: content;
+  width: 50%;
+  justify-self: center; }
 
 .full, article.content div#portfolio, main.content div#portfolio {
   grid-column: full; }
@@ -229,7 +253,7 @@ article.content, main.content {
         padding-left: .5rem;
         border-radius: 0; } }
   article.content code, article.content pre, main.content code, main.content pre {
-    font-family: "Noto Sans Mono", "Ubuntu Mono", "Courier New", monospace;
+    font-family: "Ubuntu Sans Mono", "Noto Sans Mono", "Courier New", monospace;
     font-size: 0.8rem; }
   article.content .highlight, main.content .highlight {
     margin: 0 0 1rem 0;
@@ -241,7 +265,7 @@ article.content, main.content {
       article.content .highlight div table tbody tr td:first-of-type pre, main.content .highlight div table tbody tr td:first-of-type pre {
         padding: 0 0.2rem !important; }
     article.content .highlight pre, main.content .highlight pre {
-      font-family: "Noto Sans Mono", "Ubuntu Mono", "Courier New", monospace;
+      font-family: "Ubuntu Sans Mono", "Noto Sans Mono", "Courier New", monospace;
       font-size: 0.8rem;
       padding: 0 1rem;
       /*overflow-x: scroll;
