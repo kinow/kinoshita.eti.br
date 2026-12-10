@@ -4,24 +4,36 @@
             {{- $currentPage := . -}}
             {{- range .Site.Menus.main -}}
             {{- $menu_item_url := .URL | relLangURL -}}
-            {{- $page_url:= $currentPage.RelPermalink | relLangURL -}}
+            {{- $page_url := $currentPage.RelPermalink | relLangURL -}}
+
+            {{- $isActive := eq $menu_item_url $page_url -}}
+
+            {{- if and $currentPage.IsHome (eq .Name "About") -}}
+            {{- $isActive = true -}}
+            {{- end -}}
+
+            {{- if and (eq $currentPage.Section "posts") (eq .Name "Blog") -}}
+            {{- $isActive = true -}}
+            {{- end -}}
+
             <li>
                 <a
-                        href="{{- .URL -}}"
-                        {{ if eq $menu_item_url $page_url }}
+                        href="{{ .URL }}"
+                        {{ if $isActive }}
                         class="active"
-                        aria-current="true"
-                        {{- end -}}
+                        aria-current="page"
+                        {{ end }}
                 >
                     {{- if .Pre -}}
                     {{- $icon := printf "<i data-feather=\"%s\"></i> " .Pre | safeHTML -}}
                     {{- $icon -}}
                     {{- end -}}
-                    {{- $text := print .Name | safeHTML -}}
-                    {{- $text -}}
+                    {{- .Name -}}
                 </a>
             </li>
-            {{- end }}
+            {{- end -}}
+
+
             <li class="brand">
                 <svg xmlns="http://www.w3.org/2000/svg" width="8.7033606mm" height="2.1037476mm"
                      viewBox="0 0 8.7033606 2.1037476" role="img" aria-labelledby="logo-title">
