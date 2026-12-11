@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Devops on kinow</title><link>https://kinoshita.eti.br/tags/devops.html</link><description>Recent content in Devops on kinow</description><generator>Hugo</generator><language>en-us</language><copyright>Bruno P. Kinoshita All rights reserved</copyright><lastBuildDate>Sat, 12 Dec 2026 00:06:05 +0530</lastBuildDate><atom:link href="https://kinoshita.eti.br/tags/devops/feed.xml" rel="self" type="application/rss+xml"/><item><title>Using Docker to run Cypress with Maven</title><link>https://kinoshita.eti.br/2024/08/11/using-docker-to-run-cypress-with-maven.html</link><pubDate>Sun, 11 Aug 2024 00:02:52 +0300</pubDate><guid>https://kinoshita.eti.br/2024/08/11/using-docker-to-run-cypress-with-maven.html</guid><description>&lt;p>Apache Jena runs Cypress tests from Maven, which makes running everything
+containerized a bit more difficult. To make it more complicated, we also
+used &lt;code>wait-on&lt;/code> and &lt;code>concurrently&lt;/code> to orchestrate how the tests and API
+test process are launched.&lt;/p>
+&lt;p>The solution found was to combine the &lt;a href="https://hub.docker.com/_/maven">official Maven docker image&lt;/a>,
+with the &lt;a href="https://hub.docker.com/r/cypress/included">&lt;code>cypress/included&lt;/code> image&lt;/a>,
+in a multi-stage build.&lt;/p>
+&lt;div class="popout">
+&lt;div class="highlight">&lt;pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">&lt;code class="language-dockerfile" data-lang="dockerfile">&lt;span style="display:flex;">&lt;span>&lt;span style="color:#177500"># A multi-stage image with Cypress and Java+Maven for Jena... ALv2...&lt;/span>&lt;span style="color:#000">
+&lt;/span>&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>&lt;span style="color:#000">&lt;/span>&lt;span style="color:#177500"># To build it:&lt;/span>&lt;span style="color:#000">
+&lt;/span>&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>&lt;span style="color:#000">&lt;/span>&lt;span style="color:#177500"># `docker build -t jena/build:latest .`&lt;/span>&lt;span style="color:#000">
+&lt;/span>&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>&lt;span style="color:#000">&lt;/span>&lt;span style="color:#177500">#&lt;/span>&lt;span style="color:#000">
+&lt;/span>&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>&lt;span style="color:#000">&lt;/span>&lt;span style="color:#177500"># To run it:&lt;/span>&lt;span style="color:#000">
+&lt;/span>&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>&lt;span style="color:#000">&lt;/span>&lt;span style="color:#177500"># `docker run --entrypoint &amp;#34;&amp;#34; --rm -ti jena/build:latest /bin/bash`&lt;/span>&lt;span style="color:#000">
+&lt;/span>&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>&lt;span style="color:#000">
+&lt;/span>&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>&lt;span style="color:#000">&lt;/span>&lt;span style="color:#a90d91">FROM&lt;/span>&lt;span style="color:#c41a16"> maven:3.9.8-eclipse-temurin-21-jammy AS maven&lt;/span>&lt;span style="color:#000">
+&lt;/span>&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>&lt;span style="color:#000">
+&lt;/span>&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>&lt;span style="color:#000">&lt;/span>&lt;span style="color:#177500"># The Maven stage. Nothing to see here, we simply copy artefacts&lt;/span>&lt;span style="color:#000">
+&lt;/span>&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>&lt;span style="color:#000">&lt;/span>&lt;span style="color:#177500"># from this stage onto the next one.&lt;/span>&lt;span style="color:#000">
+&lt;/span>&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>&lt;span style="color:#000">&lt;/span>&lt;span style="color:#177500"># Docs: https://hub.docker.com/_/maven&lt;/span>&lt;span style="color:#000">
+&lt;/span>&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>&lt;span style="color:#000">
+&lt;/span>&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>&lt;span style="color:#000">&lt;/span>&lt;span style="color:#a90d91">FROM&lt;/span>&lt;span style="color:#c41a16"> cypress/included:13.13.1&lt;/span>&lt;span style="color:#000">
+&lt;/span>&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>&lt;span style="color:#000">
+&lt;/span>&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>&lt;span style="color:#000">&lt;/span>&lt;span style="color:#177500"># The image with Cypress and everything else included. Compatible&lt;/span>&lt;span style="color:#000">
+&lt;/span>&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>&lt;span style="color:#000">&lt;/span>&lt;span style="color:#177500"># with temurin jammy, so we can just copy Maven and Java, and set&lt;/span>&lt;span style="color:#000">
+&lt;/span>&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>&lt;span style="color:#000">&lt;/span>&lt;span style="color:#177500"># the $PATH.&lt;/span>&lt;span style="color:#000">
+&lt;/span>&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>&lt;span style="color:#000">&lt;/span>&lt;span style="color:#177500"># Docs: https://hub.docker.com/r/cypress/included&lt;/span>&lt;span style="color:#000">
+&lt;/span>&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>&lt;span style="color:#000">&lt;/span>&lt;span style="color:#177500">#&lt;/span>&lt;span style="color:#000">
+&lt;/span>&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>&lt;span style="color:#000">&lt;/span>&lt;span style="color:#177500"># NOTE: The Cypress image must match our Cypress version in package.json.&lt;/span>&lt;span style="color:#000">
+&lt;/span>&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>&lt;span style="color:#000">&lt;/span>&lt;span style="color:#177500"># This is due to how Cypress loads the binary from the cache. It&amp;#39;ll&lt;/span>&lt;span style="color:#000">
+&lt;/span>&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>&lt;span style="color:#000">&lt;/span>&lt;span style="color:#177500"># expect a binary at `/root/.cache/Cypress/$version/Cypress/`. With&lt;/span>&lt;span style="color:#000">
+&lt;/span>&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>&lt;span style="color:#000">&lt;/span>&lt;span style="color:#177500"># the `$version` coming from the version from the package.json file.&lt;/span>&lt;span style="color:#000">
+&lt;/span>&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>&lt;span style="color:#000">
+&lt;/span>&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>&lt;span style="color:#000">&lt;/span>&lt;span style="color:#a90d91">COPY&lt;/span> --from&lt;span style="color:#000">=&lt;/span>maven /usr/share/maven/ /usr/share/maven/ &lt;span style="color:#000">
+&lt;/span>&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>&lt;span style="color:#000">&lt;/span>&lt;span style="color:#a90d91">COPY&lt;/span> --from&lt;span style="color:#000">=&lt;/span>maven /opt/java/ /opt/java&lt;span style="color:#000">
+&lt;/span>&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>&lt;span style="color:#000">
+&lt;/span>&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>&lt;span style="color:#000">&lt;/span>&lt;span style="color:#a90d91">ENV&lt;/span> &lt;span style="color:#000">PATH&lt;/span>&lt;span style="color:#000">=&lt;/span>&lt;span style="color:#c41a16">&amp;#34;/usr/share/maven/bin:/opt/java/openjdk/bin:&lt;/span>&lt;span style="color:#000">$PATH&lt;/span>&lt;span style="color:#c41a16">&amp;#34;&lt;/span>&lt;span style="color:#000">
+&lt;/span>&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>&lt;span style="color:#000">
+&lt;/span>&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>&lt;span style="color:#000">&lt;/span>&lt;span style="color:#a90d91">ENTRYPOINT&lt;/span> [&lt;span style="color:#c41a16">&amp;#34;&amp;#34;&lt;/span>]&lt;span style="color:#000">
+&lt;/span>&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>&lt;span style="color:#000">&lt;/span>&lt;span style="color:#a90d91">CMD&lt;/span> [&lt;span style="color:#c41a16">&amp;#34;mvn&amp;#34;&lt;/span>]&lt;span style="color:#000">
+&lt;/span>&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;/div>
+&lt;p>Using the image created with the &lt;code>Dockerfile&lt;/code> above, one can test Jena
+Fuseki UI with containers with:&lt;/p></description></item><item><title>Coverage report for a GitHub private repository with GitHub Actions</title><link>https://kinoshita.eti.br/2023/05/29/coverage-report-for-a-github-private-repository-with-github-actions.html</link><pubDate>Mon, 29 May 2023 20:36:52 +0300</pubDate><guid>https://kinoshita.eti.br/2023/05/29/coverage-report-for-a-github-private-repository-with-github-actions.html</guid><description>&lt;p>Normally when you add test coverage to a GitHub repository, the reporting part
+boils down to a simple call to some API that will post to a third-party external
+service like Coveralls or Codecov. Many are already on the GitHub Actions
+Market Place and a few lines of YAML are enough.&lt;/p>
+
+
+
+&lt;figure class="feature">
+
+ &lt;img
+ src='https://kinoshita.eti.br/assets/posts/2023-05-29-coverage-report-for-a-github-private-repository-with-github-actions/coverage.png'
+ alt=''
+ title=''
+ style=''
+ width=''
+ height=''
+ />
+ &lt;figcaption>A Codecov coverage report&lt;/figcaption>
+
+&lt;/figure>
+
+
+&lt;p>We had to report the test coverage of a private GitHub repository of a project
+I am working on at the moment, that could not have integration with other services
+besides GitHub. So no Coveralls and no Codecov.&lt;/p></description></item><item><title>Jenkins Active Choices with Jupyter Notebooks</title><link>https://kinoshita.eti.br/2020/03/26/jenkins-active-choices-with-jupyter-notebooks.html</link><pubDate>Thu, 26 Mar 2020 00:00:00 +0000</pubDate><guid>https://kinoshita.eti.br/2020/03/26/jenkins-active-choices-with-jupyter-notebooks.html</guid><description>&lt;p>&lt;a href="https://plugins.jenkins.io/uno-choice/">Jenkins Active Choices&lt;/a> provides interactive and reactive parameters for the Jenkins UI.
+It is used by DevOps but also by researchers in industry and academia. Some days ago I ran an experiment where I tried
+to reproduce similar behaviour of the plug-in with Jupyter Notebooks and &lt;a href="https://ipywidgets.readthedocs.io/en/stable/">ipywidgets&lt;/a>.&lt;/p>
+&lt;p>The experiment was a success, and I am convinced one could achieve the same in Jupyter Notebooks. Jenkins could be used as
+workflow manager, or the parameters could be submitted to a different workflow manager or another system.&lt;/p></description></item><item><title>Running Cylc tasks on PBS Torque with Docker</title><link>https://kinoshita.eti.br/2018/12/22/running-cylc-tasks-on-pbs-torque-with-docker.html</link><pubDate>Sat, 22 Dec 2018 00:00:00 +0000</pubDate><guid>https://kinoshita.eti.br/2018/12/22/running-cylc-tasks-on-pbs-torque-with-docker.html</guid><description>&lt;p>A few days ago I saw &lt;a href="https://groups.google.com/forum/#!topic/cylc/dP2I1Gxqi20">a post&lt;/a> at the
+Cylc Google Group, about file permissions for files generated by Cylc. The post was related to
+content created by Cylc, but in an environment with PBS.&lt;/p>
+&lt;p>For context, Cylc is an Open Source meta-scheduler, written in Python, that allows you to
+define cycle points with dependencies. These cycle points can be simple incremental integer
+numbers, or ISO8601 periods or points (e.g. run every 5 minutes, from 10 days ago until the
+next year). Cylc takes care to create an execution schedule for you, and delegate that to a
+system that runs your workflow. I work full time on this amazing Open Source tool!&lt;/p>
+&lt;p>Such system could be the local computer in background, batch systems such as &lt;code>at&lt;/code>, or PBS.
+PBS was created for NASA, to manage executing jobs taking into consideration cluster resources,
+and also using queues, priorities, and other features useful for HPC programming. Later PBS
+was acquired by Altair, an Open Source version OpenPBS was created, and later abandoned. And
+there is another fork called PBS Torque. I first encountered PBS at the São Paulo
+University, in Brazil, where they had a &lt;a href="http://www.usp.br/hpc/puma.php">PBS Torque cluster&lt;/a>.&lt;/p>
+&lt;h3 id="running-pbs-torque-with-docker">Running PBS Torque with Docker&lt;/h3>
+&lt;p>Even though I have access to an environment with Cylc and with PBS, I decided to give it a try
+and see how hard it would be to reproduce it with Docker. One thing that I like about this
+approach is the possibility to share the work with others online. I believe it improves
+communication, agility, and can be useful for posterity.&lt;/p></description></item><item><title>Creating a Docker container to run as a command</title><link>https://kinoshita.eti.br/2018/08/04/creating-a-docker-container-to-run-as-a-command.html</link><pubDate>Sat, 04 Aug 2018 00:00:00 +0000</pubDate><guid>https://kinoshita.eti.br/2018/08/04/creating-a-docker-container-to-run-as-a-command.html</guid><description>&lt;p>For the past two weeks at work I have been assigned to work on PHP projects. Though I used
+PHP some time ago - especially with Code Igniter and Laravel - I have not used it in a few
+years. And have been doing mostly Java nowadays.&lt;/p>
+&lt;p>The complete project setup was done by co-workers. I had a PHP project, using Symfony, several
+bundles and libraries, and Postgres. But it required just running a few commands to set up
+AWS settings, and then fire up Docker Compose.&lt;/p></description></item><item><title>Troubleshooting a Jenkins Plug-in compatibility issue</title><link>https://kinoshita.eti.br/2017/04/17/troubleshooting-a-jenkins-plug-in-compatibility-issue.html</link><pubDate>Mon, 17 Apr 2017 00:00:00 +0000</pubDate><guid>https://kinoshita.eti.br/2017/04/17/troubleshooting-a-jenkins-plug-in-compatibility-issue.html</guid><description>&lt;p>This post is probably different from others. I will give a TL;DR, but will then
+give you a copy of
+&lt;a href="https://issues.jenkins-ci.org/browse/JENKINS-42655?focusedCommentId=291470&amp;amp;page=com.atlassian.jira.plugin.system.issuetabpanels%3Acomment-tabpanel#comment-291470">a comment of a Jenkins JIRA issue&lt;/a>.
+Hope you have fun reading it,
+specially if you maintain Jenkins servers or plug-ins.&lt;/p>
+&lt;p>TL;DR: there was an issue in Jenkins Job DSL Plug-in, that caused jobs created to
+have an invalid script. The fix had not been released, but was already in the
+master branch in GitHub.&lt;/p></description></item><item><title>Order of containers in Docker Compose</title><link>https://kinoshita.eti.br/2017/03/14/order-of-containers-in-docker-compose.html</link><pubDate>Tue, 14 Mar 2017 00:00:00 +0000</pubDate><guid>https://kinoshita.eti.br/2017/03/14/order-of-containers-in-docker-compose.html</guid><description>&lt;p>In Docker Compose you are able to control the startup order of the containers via
+the &lt;em>depends_on&lt;/em> statement. This is documented in &lt;a href="https://docs.docker.com/compose/startup-order/">Controlling startup order in Compose&lt;/a>.&lt;/p>
+&lt;p>If you have a simple setup, with Tomcat and Postgres, sometimes Postgres will start first, but Compose
+will initialize Tomcat before Postgres has fully booted. When that happens, you may receive 401, 404, or other
+application errors.&lt;/p>
+&lt;p>You can fix it by combining &lt;em>depends_on&lt;/em> with a &lt;em>healthcheck&lt;/em>. For example:&lt;/p></description></item><item><title>PermGen errors and java.lang.ClassCastException: com.sun.crypto.provider.AESCipher cannot be cast to javax.crypto.CipherSpi running Jenkins plug-in tests with PowerMock</title><link>https://kinoshita.eti.br/2016/12/19/permgen-errors-and-java.lang.classcastexception-com.sun.crypto.provider.aescipher-cannot-be-cast-to-javax.crypto.cipherspi-running-jenkins-plug-in-tests-with-powermock.html</link><pubDate>Mon, 19 Dec 2016 00:00:00 +0000</pubDate><guid>https://kinoshita.eti.br/2016/12/19/permgen-errors-and-java.lang.classcastexception-com.sun.crypto.provider.aescipher-cannot-be-cast-to-javax.crypto.cipherspi-running-jenkins-plug-in-tests-with-powermock.html</guid><description>&lt;p>Recently while working on a Jenkins plugin some tests were failing with PermGen errors.
+Even though it worked in my notebook at home (with Java 8, thus no Permgen), it failed
+in a CloudBees hosted Jenkins job, and also on my Mac (with Java 7) at work.&lt;/p>
+&lt;p>As I could not change the settings in the CloudBees hosted Jenkins, I decided to spent some
+time investigating why these tests would require so much memory. Then I found
+&lt;a href="https://angus.nyc/2015/fixing-common-powermock-problems/">this blog post about PowerMock&lt;/a>.&lt;/p></description></item><item><title>Performance problems in Jenkins TAP Plug-in &amp;mdash; part 1</title><link>https://kinoshita.eti.br/2016/09/03/performance-problems-in-jenkins-tap-plug-in-mdash-part-1.html</link><pubDate>Sat, 03 Sep 2016 00:00:00 +0000</pubDate><guid>https://kinoshita.eti.br/2016/09/03/performance-problems-in-jenkins-tap-plug-in-mdash-part-1.html</guid><description>&lt;p>&lt;a href="https://issues.jenkins-ci.org/browse/JENKINS-17887">JENKINS-17887&lt;/a> reports performance problems in the &lt;a href="https://wiki.jenkins-ci.org/display/JENKINS/TAP+Plugin">Jenkins TAP Plug-in&lt;/a>. It also lists a series of suggestions on how to improve the Jenkins TAP Plug-in performance. On this initial post, we will get a general idea of how the plug-in performs for large projects.&lt;/p>
+&lt;p>&lt;a href="http://bioperl.org/">BioPerl&lt;/a> has over 21K tests. That should be enough for giving an initial idea of CPU, memory and disk usage for the plug-in.&lt;/p>
+&lt;div class="highlight">&lt;pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">&lt;code class="language-shell" data-lang="shell">&lt;span style="display:flex;">&lt;span>git clone https://github.com/bioperl/bioperl-live.git
+&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>&lt;span style="color:#a90d91">cd&lt;/span> bioperl-live
+&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>sudo cpanm -vv --installdeps --notest .
+&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>sudo cpanm Set::Scalar Graph::Directed XML::LibXML XML::SAX &lt;span style="color:#c41a16">\
+&lt;/span>&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>&lt;span style="color:#c41a16">&lt;/span> SVG XML::Parser::PerlSAX Convert::Binary::C XML::SAX::Writer &lt;span style="color:#c41a16">\
+&lt;/span>&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>&lt;span style="color:#c41a16">&lt;/span> XML::DOM::XPath Spreadsheet::ParseExcel XML::SAX::Writer &lt;span style="color:#c41a16">\
+&lt;/span>&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>&lt;span style="color:#c41a16">&lt;/span> XML::DOM HTML::TableExtract XML::Simple Test::Pod DBI
+&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>prove -r t/ -a tests.tar.gz
+&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>
+&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>All tests successful.
+&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>&lt;span style="color:#000">Files&lt;/span>&lt;span style="color:#000">=&lt;/span>325, &lt;span style="color:#000">Tests&lt;/span>&lt;span style="color:#000">=&lt;/span>21095, &lt;span style="color:#1c01ce">94&lt;/span> wallclock secs &lt;span style="color:#000">(&lt;/span> 2.47 usr 0.55 sys + 88.29 cusr 3.85 &lt;span style="color:#000">csys&lt;/span> &lt;span style="color:#000">=&lt;/span> 95.16 CPU&lt;span style="color:#000">)&lt;/span>
+&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>Result: PASS
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>When the test results are parsed, the plug-in also copies TAP files over to the master, in a folder called &lt;em>tap-master-files&lt;/em>.&lt;/p></description></item><item><title>Using Active Choices with Role Strategy Plug-in</title><link>https://kinoshita.eti.br/2016/04/24/using-active-choices-with-role-strategy-plug-in.html</link><pubDate>Sun, 24 Apr 2016 00:00:00 +0000</pubDate><guid>https://kinoshita.eti.br/2016/04/24/using-active-choices-with-role-strategy-plug-in.html</guid><description>&lt;p>Having worked in Open Source for a few years, one of my favorite things is when you can
+share experience with other people that you meet. &lt;a href="https://github.com/agray">Andrew Gray&lt;/a>
+has worked with .NET and Jenkins for years, and we met through Open Source. He has helped me
+in the past with Jenkins and .NET, and also maintains the blog
+&lt;a href="http://jenkinsheaven.blogspot.co.nz/">Jenkins.NET&lt;/a>.&lt;/p>
+&lt;p>A couple of days ago he sent me an interesting question. He asked me if that would be possible
+to use Active Choices Plug-in with the &lt;a href="https://wiki.jenkins-ci.org/display/JENKINS/Role+Strategy+Plugin">Role Strategy Plug-in&lt;/a>.
+This plug-in lets you define roles, define which permissions a role has, and then assign users to the roles.&lt;/p></description></item><item><title>Trying SaltStack with Docker</title><link>https://kinoshita.eti.br/2016/04/17/trying-saltstack-with-docker.html</link><pubDate>Sun, 17 Apr 2016 00:00:00 +0000</pubDate><guid>https://kinoshita.eti.br/2016/04/17/trying-saltstack-with-docker.html</guid><description>&lt;p>Some weeks ago I started learning &lt;a href="http://saltstack.com/">SaltStack&lt;/a> for a project at work. But I couldn&amp;rsquo;t
+find a good Docker image for that and I had to ask the Ops team for some VM&amp;rsquo;s. We
+are having a rainy weekend in Auckland, so I decided to have another look at the
+&lt;a href="https://wiki.jenkins-ci.org/display/JENKINS/saltstack-plugin">Jenkins SaltStack Plug-in&lt;/a>.&lt;/p>
+&lt;p>But now since I was at home, I couldn&amp;rsquo;t use the VM&amp;rsquo;s that I had access to at
+work. So decided to look again at Docker or Vagrant images. After playing
+with a few images, I found &lt;a href="https://hub.docker.com/r/bbinet/salt-master/">bbinet/salt-master&lt;/a>.
+It not only sets up a master, but also provides an easy way to enable the cherrypy
+API (necessary for the Jenkins plug-in).&lt;/p></description></item><item><title>Deploying WAR files to Tomcat with Jenkins</title><link>https://kinoshita.eti.br/2016/03/20/deploying-war-files-to-tomcat-with-jenkins.html</link><pubDate>Sun, 20 Mar 2016 00:00:00 +0000</pubDate><guid>https://kinoshita.eti.br/2016/03/20/deploying-war-files-to-tomcat-with-jenkins.html</guid><description>&lt;p>&lt;strong>Table of Contents&lt;/strong>&lt;/p>
+&lt;ul>
+&lt;li>&lt;a href="#1-deploying-with-custom-scripts">Deploying with custom scripts&lt;/a>&lt;/li>
+&lt;li>&lt;a href="#2-deploying-with-a-build-tool">Deploying with a build tool&lt;/a>&lt;/li>
+&lt;li>&lt;a href="#3-deploying-with-a-build-server">Deploying with a build server&lt;/a>&lt;/li>
+&lt;li>&lt;a href="#final-thoughts">Final thoughts&lt;/a>&lt;/li>
+&lt;/ul>
+&lt;p>A co-worker asked me this week about how to deploy a WAR file to Tomcat with Jenkins. In my team we are
+currently maintaining and deploying about 10 Java web systems, but we have no consistent way of deploying
+the applications to Tomcat yet. In the past I used Ant, Maven, Cargo, Grunt, and Jenkins, so I
+decided to write this short post to show a few different ways it can be achieved, à la
+&lt;a href="https://en.wikipedia.org/wiki/There's_more_than_one_way_to_do_it">Perl&amp;rsquo;s TMTOWTDI&lt;/a> motto.&lt;/p>
+&lt;h2>&lt;a name="1-deploying-with-custom-scripts" style="color: #222222;">#1 Deploying with custom scripts&lt;/a>&lt;/h2>
+&lt;p>At first you may be tempted to write your own script to deploy to Tomcat with some Shell, Perl, Python
+or Java. But I think I would choose this option only because either I needed some feature that is not
+available in the other options, or in order to call other tasks or debug some problem.&lt;/p>
+&lt;p>Example:&lt;/p>
+&lt;div class="highlight">&lt;pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">&lt;code class="language-bash" data-lang="bash">&lt;span style="display:flex;">&lt;span>$ docker run -d -p 8888:8080 jeanblanchard/tomcat:8
+&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>$ git clone https://github.com/spring-projects/spring-petclinic.git &lt;span style="color:#000">&amp;amp;&amp;amp;&lt;/span> &lt;span style="color:#a90d91">cd&lt;/span> spring-petclinic &lt;span style="color:#000">&amp;amp;&amp;amp;&lt;/span> mvn package
+&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>$ curl --upload-file target/petclinic.war &lt;span style="color:#c41a16">&amp;#34;http://admin:admin@localhost:8888/manager/text/deploy?path=/spring-petclinic&amp;amp;update=true&amp;#34;&lt;/span>
+&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>OK - Deployed application at context path /spring-petclinic
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div></description></item><item><title>How does the Jenkins Credentials Plug-in store passwords?</title><link>https://kinoshita.eti.br/2015/09/07/how-does-the-jenkins-credentials-plug-in-store-passwords.html</link><pubDate>Mon, 07 Sep 2015 00:00:00 +0000</pubDate><guid>https://kinoshita.eti.br/2015/09/07/how-does-the-jenkins-credentials-plug-in-store-passwords.html</guid><description>&lt;p>&lt;a href="https://wiki.jenkins-ci.org/display/JENKINS/Credentials+Plugin">Jenkins Credentials Plug-in&lt;/a> manages credentials stored in Jenkins. These credentials can be used in many jobs and by plug-ins for executing SSH commands, authenticating to systems, or running other commands that need some sort of authentication or authorisation.&lt;/p>
+&lt;p>I recently used its API for the first time in the &lt;a href="https://github.com/biouno/figshare-plugin">BioUno figshare Plug-in&lt;/a> to store OAuth 1.0 credentials (consumer key, consumer secret, token key, token secret). This &lt;a href="http://biouno.org/2015/09/05/using_jenkins_credentials_plugin_to_create_the_biouno_figshare_plugin/">blog post&lt;/a> has more details about how we used the plug-in, but this post is specifically on how the passwords are stored by Jenkins.&lt;/p></description></item><item><title>Groovy Hooks in Jenkins for increasing logging level</title><link>https://kinoshita.eti.br/2015/04/12/groovy-hooks-in-jenkins-for-increasing-logging-level.html</link><pubDate>Sun, 12 Apr 2015 00:00:00 +0000</pubDate><guid>https://kinoshita.eti.br/2015/04/12/groovy-hooks-in-jenkins-for-increasing-logging-level.html</guid><description>&lt;p>Yesterday, while debugging a problem we had in the &lt;a href="http://biouno.org">BioUno&lt;/a> update center,
+I realized that after &lt;a href="https://wiki.jenkins-ci.org/display/JENKINS/Logging">increasing the logging level in the WEB interface&lt;/a>,
+the messages that I needed weren&amp;rsquo;t being displayed in the logs.&lt;/p>
+&lt;p>It happened because some of the logging happened during Jenkins initialization, and before I could adjust the log level.&lt;/p>
+&lt;p>The solution was to use a &lt;a href="https://wiki.jenkins-ci.org/display/JENKINS/Groovy+Hook+Script">Groovy Hook Script&lt;/a>.
+If you are familiar with Linux init scripts, the idea is quite similar.&lt;/p></description></item><item><title>Treemapping Jenkins Extension Points with R</title><link>https://kinoshita.eti.br/2014/05/19/treemapping-jenkins-extension-points-with-r.html</link><pubDate>Mon, 19 May 2014 00:00:00 +0000</pubDate><guid>https://kinoshita.eti.br/2014/05/19/treemapping-jenkins-extension-points-with-r.html</guid><description>&lt;p>I have been playing with R and its packages for some time, and decided to study it a
+bit harder. Last week I started reading the &lt;a href="http://adv-r.had.co.nz/">Advanced R Programming&lt;/a>
+by Hadley Wickham.&lt;/p>
+&lt;p>One of the first chapters talks about the basic data structures in R. In order to
+get my feet wet I thought about a simple example: &lt;a href="http://en.wikipedia.org/wiki/Treemapping">treemapping&lt;/a>
+Jenkins extension points.&lt;/p>
+
+
+
+&lt;figure class="feature">
+
+ &lt;img
+ src='https://kinoshita.eti.br/assets/posts/2014-05-19-treemapping-jenkins-extension-points-with-r/extension_points.png'
+ alt=''
+ title=''
+ style=''
+ width=''
+ height=''
+ />
+ &lt;figcaption>&lt;/figcaption>
+
+&lt;/figure></description></item><item><title>Running BDD tests from TestLink in Jenkins</title><link>https://kinoshita.eti.br/2012/11/07/running-bdd-tests-from-testlink-in-jenkins.html</link><pubDate>Wed, 07 Nov 2012 00:00:00 +0000</pubDate><guid>https://kinoshita.eti.br/2012/11/07/running-bdd-tests-from-testlink-in-jenkins.html</guid><description>&lt;p>Last night and this morning I spent some time working on running
+&lt;a href="http://en.wikipedia.org/wiki/Behavior-driven_development">BDD&lt;/a> tests that were created in
+&lt;a href="http://www.teamst.org">TestLink&lt;/a> in &lt;a href="http://jenkins-ci.org">Jenkins&lt;/a>, using
+&lt;a href="https://wiki.jenkins-ci.org/display/JENKINS/TestLink+Plugin">testlink-plugin&lt;/a>.&lt;/p>
+&lt;p>Similar integration has already been proposed in &lt;a href="http://www.sqaopen.net/blog/en/?tag=jinfeng">JinFeng&lt;/a>,
+by Olivier Renault. Basically, you write BDD stories in TestLink (a story goes into the Test Case summary),
+Jenkins retrieves these stories and executes them using a skeleton project.&lt;/p>
+
+
+
+&lt;figure class="feature">
+
+ &lt;img
+ src='https://kinoshita.eti.br/assets/posts/2012-11-07-running-bdd-tests-from-testlink-in-jenkins/tl_bdd.png'
+ alt=''
+ title=''
+ style=''
+ width=''
+ height=''
+ />
+ &lt;figcaption>&lt;/figcaption>
+
+&lt;/figure>
+
+
+&lt;p>There are many ways to use BDD. In some of them you write code like Java, Ruby or Perl, and in others you write a DSL. I started working with JBehave, but for this integration, I preferred to use a &lt;a href="http://en.wikipedia.org/wiki/Domain-specific_language" title="DSL">DSL&lt;/a> - as TestLink doesn&amp;rsquo;t maintain source code, only test cases -, so I switched to &lt;a href="http://www.easyb.org" title="easyb">easyb&lt;/a>.&lt;/p></description></item><item><title>A quick view on Wordpress, Mantis and Jenkins plug-in API</title><link>https://kinoshita.eti.br/2012/10/25/a-quick-view-on-wordpress-mantis-and-jenkins-plug-in-api.html</link><pubDate>Thu, 25 Oct 2012 00:00:00 +0000</pubDate><guid>https://kinoshita.eti.br/2012/10/25/a-quick-view-on-wordpress-mantis-and-jenkins-plug-in-api.html</guid><description>&lt;p>I'm preparing a &lt;em>plug-in API proposal for &lt;a href="http://www.teamst.org" title="TestLink">TestLink&lt;/a>&lt;/em>, and thought that the best way to learn how to write a good plug-in API would be by looking at other application's plug-in API's.&lt;/p>
+
+
+
+&lt;figure class="feature">
+
+ &lt;img
+ src='https://kinoshita.eti.br/assets/posts/2012-10-25-a-quick-view-on-wordpress-mantis-and-jenkins-plug-in-api/testlink_logo_2.jpg%20'
+ alt=''
+ title=''
+ style=''
+ width=''
+ height=''
+ />
+ &lt;figcaption>&lt;/figcaption>
+
+&lt;/figure>
+
+
+&lt;p>This post contains information that I gathered for creating this new API, but that may also be useful for other programmers. I used &lt;a href="#wp">Wordpress&lt;/a>, &lt;a href="#mantis">Mantis&lt;/a> and &lt;a href="#jenkins">Jenkins&lt;/a> in this study. Let me know if you find any mistakes or if you have any other suggestions.&lt;/p></description></item><item><title>Adding coverage reports in Jenkins with GoogleTest and gcovr</title><link>https://kinoshita.eti.br/2012/10/16/adding-coverage-reports-in-jenkins-with-googletest-and-gcovr.html</link><pubDate>Tue, 16 Oct 2012 00:00:00 +0000</pubDate><guid>https://kinoshita.eti.br/2012/10/16/adding-coverage-reports-in-jenkins-with-googletest-and-gcovr.html</guid><description>&lt;p>After the [last post]({% post_url 2012-10-11-jenkins-testlink-and-gtest-in-5-minutes-or-so %}) about
+&lt;a href="http://code.google.com/p/googletest/">GoogleTest&lt;/a> and &lt;a href="http://www.teamst.org">TestLink&lt;/a> using
+&lt;a href="https://wiki.jenkins-ci.org/display/JENKINS/TestLink+Plugin">Jenkins TestLink Plug-in&lt;/a>, I received an e-mail
+asking about &lt;a href="http://en.wikipedia.org/wiki/Code_coverage">coverage&lt;/a> with GoogleTest and
+&lt;a href="http://www.jenkins-ci.org">Jenkins&lt;/a>. I&amp;rsquo;ve just updated the
+&lt;a href="https://github.com/kinow/gtest-tap-listener/blob/master/samples/Makefile">Makefile&lt;/a> in the samples
+directory, of the &lt;a href="https://github.com/kinow/gtest-tap-listener">GoogleTest TAP listener project&lt;/a>,
+to output coverage data.&lt;/p>
+&lt;p>Basically, you have to add the compiler flags &lt;code>-fprofile-arcs -ftest-coverage&lt;/code> and link the executable with
+&lt;code>-lgcov&lt;/code>. Take a look at the project&amp;rsquo;s Makefile and you&amp;rsquo;ll notice how simple it is. In order to have Jenkins
+interpreting your coverage report, you&amp;rsquo;ll have to convert it to &lt;a href="http://cobertura.sourceforge.net">cobertura&lt;/a>
+XML. There is a Python utility that can be used for this: &lt;a href="https://software.sandia.gov/trac/fast/wiki/gcovr">gcovr&lt;/a>.
+Download it and copy it to somewhere where Jenkins can execute it (e.g.: &lt;code>/usr/local/bin&lt;/code>).&lt;/p>
+&lt;p>Now, if you&amp;rsquo;ve followed the instructions from the previous post, you should have a job that reports your GoogleTest
+tests from Jenkins to TestLink using the plug-in, and is downloading the source code from GitHub. Add an extra build
+step (Shell) to execute &lt;code>gcovr&lt;/code>.&lt;/p></description></item><item><title>Jenkins, TestLink and GTest in 5 minutes (or so)</title><link>https://kinoshita.eti.br/2012/10/11/jenkins-testlink-and-gtest-in-5-minutes-or-so.html</link><pubDate>Thu, 11 Oct 2012 00:00:00 +0000</pubDate><guid>https://kinoshita.eti.br/2012/10/11/jenkins-testlink-and-gtest-in-5-minutes-or-so.html</guid><description>&lt;p>This is a 5 minutes guide on creating a job for a C++ project in &lt;a href="http://www.jenkins-ci.org" title="Jenkins CI">Jenkins&lt;/a> with &lt;a href="http://code.google.com/p/googletest" title="GoogleTest">GoogleTest&lt;/a> and reporting the test results back to &lt;a href="http://www.teamst.org" title="TestLink">TestLink&lt;/a>, with &lt;a href="https://wiki.jenkins-ci.org/display/JENKINS/TestLink+Plugin" title="Jenkins TestLink Plug-in">testlink-plugin&lt;/a>.&lt;/p>
+&lt;h2 id="the-test-project-with-googletest">The test project with GoogleTest&lt;/h2>
+&lt;p>For this simple guide we will use the samples that come with &lt;a href="https://github.com/kinow/gtest-tap-listener" title="GTest TAP Listener">GTest TAP Listener&lt;/a>. You can get the code from GitHub with &lt;code>git clone git://github.com/kinow/gtest-tap-listener.git&lt;/code>. Take a look at &lt;code>gtest-tap-listener/samples/src/&lt;/code>, there you will find two C++ files: &lt;code>gtest_main.cc&lt;/code> and &lt;code>gtest_testHelloWorld.cc&lt;/code>.&lt;/p>
+&lt;p>&lt;code>gtest_main.cc&lt;/code> has the &lt;a href="http://code.google.com/p/googletest/wiki/Primer#Writing_the_main()_Function" title="GTest main function">main function&lt;/a>, and executes the test suite. And &lt;code>gtest_testHelloWorld.cc&lt;/code> has the test cases and tests. Take note of the test case and tests names.&lt;/p>
+
+
+
+&lt;figure class="feature">
+
+ &lt;img
+ src='https://kinoshita.eti.br/assets/posts/2012-10-11-jenkins-testlink-and-gtest-in-5-minutes-or-so/screenshot_001.png'
+ alt=''
+ title=''
+ style=''
+ width=''
+ height=''
+ />
+ &lt;figcaption>&lt;/figcaption>
+
+&lt;/figure></description></item><item><title>Testing shell code and producing TAP using Jenkins?</title><link>https://kinoshita.eti.br/2011/12/30/testing-shell-code-and-producing-tap-using-jenkins.html</link><pubDate>Fri, 30 Dec 2011 00:00:00 +0000</pubDate><guid>https://kinoshita.eti.br/2011/12/30/testing-shell-code-and-producing-tap-using-jenkins.html</guid><description>&lt;p>Definitely reading &lt;a title="Hacker News" href="http://news.ycombinator.com/">Hacker News&lt;/a> before going to bed is a bad idea :-) Same goes for &lt;a title="Reddit" href="http://www.reddit.com">Reddit&lt;/a>. So, I found a link about &lt;a title="Bats" href="https://github.com/sstephenson/bats">Bats&lt;/a>, a tool to execute tests in Shell and output &lt;a title="Test Anything Protocol" href="http://testanything.org">TAP&lt;/a> - Test Anything Protocol. Then I thought; why not ask the author to include Bats under the list of &lt;a title="TAP Producers" href="http://testanything.org/wiki/index.php/TAP_Producers#SH_.2F_Shell_Script">Producers&lt;/a> in &lt;a title="Test Anything Protocol" href="http://testanything.org">testanything.org&lt;/a>?&lt;/p>
+&lt;p>But you know what? Why not execute execute locally first to check if that&amp;rsquo;s working&amp;hellip; moreover, why not use &lt;a title="Jenkins TAP Plug-in" href="https://wiki.jenkins-ci.org/display/JENKINS/TAP+Plugin">Jenkins TAP Plug-in&lt;/a> and see what happens?&lt;/p></description></item></channel></rss>
