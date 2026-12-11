@@ -1,10 +1,10 @@
 ---
 categories:
-- blog
-date: "2013-07-04T00:00:00Z"
+- Technology
+date: '2013-07-04T00:00:00Z'
 tags:
 - monitoring
-- python
+- software development
 title: Too many SQL variables exception in Graphite with SQLite3
 ---
 

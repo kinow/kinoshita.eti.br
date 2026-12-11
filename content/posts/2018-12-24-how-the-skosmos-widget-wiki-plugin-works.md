@@ -1,12 +1,10 @@
 ---
 categories:
-- blog
-date: "2018-12-24T00:00:00Z"
+- Technology
+date: '2018-12-24T00:00:00Z'
 tags:
-- php
-- skosmos
+- software development
 - semantic web
-- vocabulary server
 title: How the Skosmos Widget Wiki plugin works
 ---
 

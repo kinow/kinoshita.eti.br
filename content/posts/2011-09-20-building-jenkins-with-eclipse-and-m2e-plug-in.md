@@ -1,10 +1,10 @@
 ---
 categories:
-- blog
-date: "2011-09-20T00:00:00Z"
+- Technology
+date: '2011-09-20T00:00:00Z'
 tags:
-- java
-- jenkins
+- software development
+- devops
 title: Building Jenkins with Eclipse and m2e plug-in
 ---
 

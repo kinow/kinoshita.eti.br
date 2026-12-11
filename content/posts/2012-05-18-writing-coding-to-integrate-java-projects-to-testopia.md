@@ -1,9 +1,9 @@
 ---
 categories:
-- blog
-date: "2012-05-18T00:00:00Z"
+- Technology
+date: '2012-05-18T00:00:00Z'
 tags:
-- java
+- software development
 title: Writing code to integrate Java projects to Testopia
 ---
 

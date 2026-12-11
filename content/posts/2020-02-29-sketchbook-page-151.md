@@ -1,12 +1,10 @@
 ---
 categories:
-- drawing
-date: "2020-02-29T00:00:00Z"
+- art
+date: '2020-02-29T00:00:00Z'
 tags:
-- writing
-- natural history drawing
-- sciart
 - drawing
+- illustration
 title: Sketchbook page 151
 ---
 

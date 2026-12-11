@@ -1,11 +1,10 @@
 ---
 categories:
-- blog
-date: "2012-12-21T00:00:00Z"
+- Technology
+date: '2012-12-21T00:00:00Z'
 tags:
-- apache software foundation
-- java
-- functional programming
+- open source
+- software development
 title: Using Apache Commons Functor functional interfaces with Java 8 lambdas
 ---
 

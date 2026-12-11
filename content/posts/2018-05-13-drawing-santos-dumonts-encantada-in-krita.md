@@ -1,10 +1,9 @@
 ---
 categories:
-- drawing
-date: "2018-05-13T00:00:00Z"
+- art
+date: '2018-05-13T00:00:00Z'
 tags:
-- opensource
-- illustrations
+- open source
 - krita
 title: Drawing Santos Dumont's "Encantada" in Krita
 ---

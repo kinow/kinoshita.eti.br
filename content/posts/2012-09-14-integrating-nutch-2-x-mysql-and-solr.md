@@ -1,10 +1,10 @@
 ---
 categories:
-- blog
-date: "2012-09-14T00:00:00Z"
+- Technology
+date: '2012-09-14T00:00:00Z'
 tags:
-- apache software foundation
-- web crawling
+- open source
+- data engineering
 title: Integrating Nutch 2.x, MySQL and Solr
 ---
 

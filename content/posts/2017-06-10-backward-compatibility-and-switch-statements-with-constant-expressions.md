@@ -1,12 +1,10 @@
 ---
 categories:
-- blog
-date: "2017-06-10T00:00:00Z"
+- Technology
+date: '2017-06-10T00:00:00Z'
 tags:
-- java
-- programming
-- apache software foundation
-- opensource
+- software development
+- open source
 title: Backward compatibility and switch statement with constant expressions
 ---
 

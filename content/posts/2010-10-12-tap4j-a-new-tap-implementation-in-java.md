@@ -1,11 +1,10 @@
 ---
 categories:
-- blog
-date: "2010-10-12T00:00:00Z"
+- Technology
+date: '2010-10-12T00:00:00Z'
 tags:
-- test anything protocol
-- java
-- software quality
+- software testing
+- software development
 title: tap4j - A new TAP implementation in Java
 ---
 

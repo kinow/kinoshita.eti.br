@@ -1,17 +1,14 @@
 ---
 categories:
-- blog
-date: "2019-05-17T00:00:00Z"
+- Technology
+date: '2019-05-17T00:00:00Z'
 note: This is based on a WIP pull request, and what is being described here may be
   outdated by the time the pull request has been reviewed and merged. But it should
   still give you an idea of what we are working on.
 tags:
-  - python
-  - cylc
-  - graphql
-  - workflows
-  - programming
-  - opensource
+- software development
+- scientific computing
+- open source
 title: A look at the first implementation of GraphQL in Cylc
 ---
 

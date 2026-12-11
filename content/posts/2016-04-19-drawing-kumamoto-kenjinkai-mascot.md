@@ -1,9 +1,8 @@
 ---
 categories:
-- drawing
-date: "2016-04-19T00:00:00Z"
-tags:
-- illustrations
+- art
+date: '2016-04-19T00:00:00Z'
+tags: []
 title: 'Drawing: Kumamoto Kenjinkai mascot'
 ---
 

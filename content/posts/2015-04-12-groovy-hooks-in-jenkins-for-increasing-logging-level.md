@@ -1,10 +1,10 @@
 ---
 categories:
-- blog
-date: "2015-04-12T00:00:00Z"
+- Technology
+date: '2015-04-12T00:00:00Z'
 tags:
-- jenkins
-- groovy
+- devops
+- software development
 title: Groovy Hooks in Jenkins for increasing logging level
 ---
 

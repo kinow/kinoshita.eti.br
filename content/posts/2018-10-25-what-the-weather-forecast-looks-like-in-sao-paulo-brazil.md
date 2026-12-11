@@ -1,7 +1,7 @@
 ---
 categories:
-- blog
-date: "2018-10-25T00:00:00Z"
+- writing
+date: '2018-10-25T00:00:00Z'
 tags:
 - forecast
 title: What the weather forecast looks like in Sao Paulo, Brazil

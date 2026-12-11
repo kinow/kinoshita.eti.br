@@ -1,11 +1,10 @@
 ---
 categories:
-- blog
-date: "2016-09-03T00:00:00Z"
+- Technology
+date: '2016-09-03T00:00:00Z'
 tags:
-- programming
-- jenkins
-- software quality
+- devops
+- software testing
 title: Performance problems in Jenkins TAP Plug-in &mdash; part 1
 ---
 

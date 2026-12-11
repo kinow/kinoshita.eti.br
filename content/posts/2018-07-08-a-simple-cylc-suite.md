@@ -1,12 +1,11 @@
 ---
 categories:
-- blog
-date: "2018-07-08T00:00:00Z"
+- Technology
+date: '2018-07-08T00:00:00Z'
 tags:
-  - opensource
-  - workflows
-  - cylc
-  - python
+- open source
+- scientific computing
+- software development
 title: A simple Cylc suite
 ---
 

@@ -1,10 +1,9 @@
 ---
 categories:
-- blog
-date: "2011-03-25T00:00:00Z"
+- Technology
+date: '2011-03-25T00:00:00Z'
 tags:
-- software quality
-- presentations
+- software testing
 title: Belgium Testing Days 2011 Pictures
 ---
 

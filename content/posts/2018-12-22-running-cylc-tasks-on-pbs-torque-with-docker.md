@@ -1,14 +1,11 @@
 ---
 categories:
-- blog
-date: "2018-12-22T00:00:00Z"
+- Technology
+date: '2018-12-22T00:00:00Z'
 tags:
-  - cylc
-  - python
-  - hpc
-  - docker
-  - workflows
-  - programming
+- scientific computing
+- software development
+- devops
 title: Running Cylc tasks on PBS Torque with Docker
 ---
 

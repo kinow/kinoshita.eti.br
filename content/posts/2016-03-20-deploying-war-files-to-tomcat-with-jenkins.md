@@ -1,11 +1,9 @@
 ---
 categories:
-- blog
-date: "2016-03-20T00:00:00Z"
+- Technology
+date: '2016-03-20T00:00:00Z'
 tags:
-- jenkins
-- tomcat
-- docker
+- devops
 title: Deploying WAR files to Tomcat with Jenkins
 ---
 

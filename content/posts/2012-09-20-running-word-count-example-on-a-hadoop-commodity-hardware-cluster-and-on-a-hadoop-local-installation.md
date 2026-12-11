@@ -1,9 +1,9 @@
 ---
 categories:
-- blog
-date: "2012-09-20T00:00:00Z"
+- Technology
+date: '2012-09-20T00:00:00Z'
 tags:
-- big data
+- scientific computing
 title: Running word-count example on a Hadoop commodity-hardware cluster and on a
   Hadoop local installation
 ---

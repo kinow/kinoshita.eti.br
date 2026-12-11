@@ -1,11 +1,11 @@
 ---
 categories:
-- blog
-date: "2018-02-03T00:00:00Z"
+- Technology
+date: '2018-02-03T00:00:00Z'
 tags:
 - r shiny
-- r
-- opensource
+- software development
+- open source
 title: R Shiny + Ansible = shiny.nzoss.org.nz
 ---
 

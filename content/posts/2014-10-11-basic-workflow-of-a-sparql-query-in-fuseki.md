@@ -1,10 +1,9 @@
 ---
 categories:
-- blog
-date: "2014-10-11T00:00:00Z"
+- Technology
+date: '2014-10-11T00:00:00Z'
 tags:
-- sparql
-- jena
+- semantic web
 title: Basic workflow of a SPARQL query in Fuseki
 ---
 

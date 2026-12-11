@@ -1,9 +1,9 @@
 ---
 categories:
-- blog
-date: "2016-11-07T00:00:00Z"
+- Technology
+date: '2016-11-07T00:00:00Z'
 tags:
-- java
+- software development
 title: Content negotiation with Spring Boot and React
 ---
 

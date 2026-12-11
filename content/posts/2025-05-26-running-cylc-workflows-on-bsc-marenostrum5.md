@@ -1,16 +1,14 @@
 ---
-title: "Running Cylc workflows on BSC MareNostrum5"
-date: 2025-05-25T09:38:52+03:00
+title: Running Cylc workflows on BSC MareNostrum5
+date: 2025-05-25 09:38:52+03:00
 categories:
-  - blog
+- Technology
 tags:
-  - opensource
-  - cylc
-  - workflows
-  - python
-  - programming
+- open source
+- scientific computing
+- software development
 images:
-  - '/assets/posts/2025-04-26-running-cylc-workflows-on-bsc-marenostrum5/as-cylc-ec-venn.drawio.png'
+- /assets/posts/2025-04-26-running-cylc-workflows-on-bsc-marenostrum5/as-cylc-ec-venn.drawio.png
 ---
 
 > TL;DR: Using the `communication method = poll` of Cylc 8 you can easily run

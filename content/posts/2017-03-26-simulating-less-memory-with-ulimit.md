@@ -1,12 +1,11 @@
 ---
 categories:
-- blog
-date: "2017-03-26T00:00:00Z"
+- Technology
+date: '2017-03-26T00:00:00Z'
 tags:
-- c++
+- software development
 - krita
-- programming
-- opensource
+- open source
 title: Simulating less memory with ulimit
 ---
 

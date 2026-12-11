@@ -1,11 +1,10 @@
 ---
 categories:
-- blog
-date: "2017-12-02T00:00:00Z"
+- Technology
+date: '2017-12-02T00:00:00Z'
 tags:
-- programming
-- java
-- apache software foundation
+- software development
+- open source
 title: Watch out for Locales when using NumberFormat with currencies
 ---
 

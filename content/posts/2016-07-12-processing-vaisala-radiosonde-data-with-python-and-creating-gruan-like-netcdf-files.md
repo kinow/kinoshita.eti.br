@@ -1,9 +1,9 @@
 ---
 categories:
-- blog
-date: "2016-07-12T00:00:00Z"
+- Technology
+date: '2016-07-12T00:00:00Z'
 tags:
-- python
+- software development
 title: Processing Vaisala Radiosonde data with Python, and creating GRUAN-like NetCDF
   files
 ---

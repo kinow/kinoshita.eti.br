@@ -1,13 +1,11 @@
 ---
 categories:
-- blog
-date: "2018-05-29T00:00:00Z"
+- Technology
+date: '2018-05-29T00:00:00Z'
 tags:
-- jena
-- apache software foundation
-- java
-- sparql
-- opensource
+- semantic web
+- open source
+- software development
 title: What happens when you create a new dataset in Apache Jena Fuseki
 ---
 

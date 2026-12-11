@@ -1,12 +1,10 @@
 ---
 categories:
-- blog
-date: "2018-05-27T00:00:00Z"
+- Technology
+date: '2018-05-27T00:00:00Z'
 tags:
-- apache software foundation
-- jena
-- opensource
-- programming
+- open source
+- semantic web
 title: What happens when you upload a Turtle file in Apache Jena Fuseki
 ---
 

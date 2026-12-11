@@ -1,14 +1,12 @@
 ---
-title: "Logo: Java Ring"
-date: 2024-04-28T22:36:52+03:00
+title: 'Logo: Java Ring'
+date: 2024-04-28 22:36:52+03:00
 categories:
-  - programming
+- technology
 tags:
-  - opensource
-  - programming
-  - arts
+- open source
 images:
-  - '/assets/posts/2024-04-28-logo-java-ring/java-ring-logo.png'
+- /assets/posts/2024-04-28-logo-java-ring/java-ring-logo.png
 ---
 
 I created this logo sometime ago for the Java community

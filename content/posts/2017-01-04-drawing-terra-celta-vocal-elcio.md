@@ -1,9 +1,8 @@
 ---
 categories:
-- drawing
-date: "2017-01-04T00:00:00Z"
-tags:
-- illustrations
+- art
+date: '2017-01-04T00:00:00Z'
+tags: []
 title: Drawing Terra Celta vocal Elcio
 ---
 

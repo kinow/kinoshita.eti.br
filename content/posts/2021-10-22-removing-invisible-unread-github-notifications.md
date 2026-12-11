@@ -1,9 +1,9 @@
 ---
 categories:
-- blog
-date: "2021-10-22T00:00:00Z"
+- Technology
+date: '2021-10-22T00:00:00Z'
 tags:
-- opensource
+- open source
 title: Removing invisible unread GitHub notifications
 ---
 

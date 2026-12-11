@@ -1,11 +1,10 @@
 ---
 categories:
-- blog
-date: "2013-02-10T00:00:00Z"
+- Technology
+date: '2013-02-10T00:00:00Z'
 tags:
-- apache software foundation
-- functional programming
-- java
+- open source
+- software development
 title: 'Learning with Open Source: Reviewing SVN commits log'
 ---
 

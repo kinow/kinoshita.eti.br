@@ -1,12 +1,10 @@
 ---
 categories:
-- drawing
-date: "2019-02-16T00:00:00Z"
+- art
+date: '2019-02-16T00:00:00Z'
 tags:
-- inkscape
-- apache software foundation
-- opensource
-- illustrations
+- digital art
+- open source
 title: Creating a logo in Inkscape - process
 ---
 

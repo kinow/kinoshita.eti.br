@@ -1,9 +1,9 @@
 ---
 categories:
-- blog
-date: "2012-08-08T00:00:00Z"
+- Technology
+date: '2012-08-08T00:00:00Z'
 tags:
-- apache software foundation
+- open source
 title: How I started in Open Source
 ---
 

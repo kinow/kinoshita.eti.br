@@ -1,12 +1,10 @@
 ---
 categories:
-- blog
-date: "2010-11-28T00:00:00Z"
+- Technology
+date: '2010-11-28T00:00:00Z'
 tags:
-- software quality
-- presentations
-- jenkins
-- testlink
+- software testing
+- devops
 title: Automating tests with Hudson and TestLink (pt-BR only)
 ---
 

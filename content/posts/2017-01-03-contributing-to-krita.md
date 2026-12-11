@@ -1,12 +1,11 @@
 ---
 categories:
-- blog
-date: "2017-01-03T00:00:00Z"
+- Technology
+date: '2017-01-03T00:00:00Z'
 tags:
-- c++
+- software development
 - krita
-- programming
-- opensource
+- open source
 title: Contributing to Krita
 ---
 

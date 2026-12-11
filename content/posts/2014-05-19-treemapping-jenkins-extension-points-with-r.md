@@ -1,10 +1,10 @@
 ---
 categories:
-- blog
-date: "2014-05-19T00:00:00Z"
+- Technology
+date: '2014-05-19T00:00:00Z'
 tags:
-- jenkins
-- r
+- devops
+- software development
 title: Treemapping Jenkins Extension Points with R
 ---
 

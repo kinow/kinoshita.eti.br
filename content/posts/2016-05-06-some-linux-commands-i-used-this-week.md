@@ -1,9 +1,9 @@
 ---
 categories:
-- blog
-date: "2016-05-06T00:00:00Z"
+- Technology
+date: '2016-05-06T00:00:00Z'
 tags:
-- linux
+- software development
 title: Some Linux commands I used this week
 ---
 

@@ -1,10 +1,9 @@
 ---
 categories:
-- blog
-date: "2016-11-21T00:00:00Z"
+- Technology
+date: '2016-11-21T00:00:00Z'
 tags:
-- shell script
-- java
+- software development
 title: Changing Spring Boot environment variables in the command line
 ---
 

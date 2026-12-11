@@ -1,11 +1,10 @@
 ---
 categories:
-- blog
-date: "2020-03-26T00:00:00Z"
+- Technology
+date: '2020-03-26T00:00:00Z'
 tags:
-- jenkins
-- jupyter
-- python
+- devops
+- software development
 title: Jenkins Active Choices with Jupyter Notebooks
 ---
 

@@ -1,9 +1,8 @@
 ---
 categories:
-- drawing
-date: "2017-06-27T00:00:00Z"
-tags:
-- illustrations
+- art
+date: '2017-06-27T00:00:00Z'
+tags: []
 title: Drawing Archer
 ---
 

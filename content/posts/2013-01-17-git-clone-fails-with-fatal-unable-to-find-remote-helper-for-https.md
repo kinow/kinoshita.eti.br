@@ -1,9 +1,9 @@
 ---
 categories:
-- blog
-date: "2013-01-17T00:00:00Z"
+- Technology
+date: '2013-01-17T00:00:00Z'
 tags:
-- git
+- software development
 title: 'git clone fails with fatal: Unable to find remote helper for ''https'''
 ---
 

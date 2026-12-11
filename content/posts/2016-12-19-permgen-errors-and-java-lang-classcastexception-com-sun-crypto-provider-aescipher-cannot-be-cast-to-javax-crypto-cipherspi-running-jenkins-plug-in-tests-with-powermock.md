@@ -1,10 +1,10 @@
 ---
 categories:
-- blog
-date: "2016-12-19T00:00:00Z"
+- Technology
+date: '2016-12-19T00:00:00Z'
 tags:
-- jenkins
-- software quality
+- devops
+- software testing
 title: 'PermGen errors and java.lang.ClassCastException: com.sun.crypto.provider.AESCipher
   cannot be cast to javax.crypto.CipherSpi running Jenkins plug-in tests with PowerMock'
 ---

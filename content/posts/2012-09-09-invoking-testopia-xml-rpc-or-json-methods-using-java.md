@@ -1,9 +1,9 @@
 ---
 categories:
-- blog
-date: "2012-09-09T00:00:00Z"
+- Technology
+date: '2012-09-09T00:00:00Z'
 tags:
-- java
+- software development
 title: Invoking Testopia XML-RPC or JSON methods using Java
 ---
 

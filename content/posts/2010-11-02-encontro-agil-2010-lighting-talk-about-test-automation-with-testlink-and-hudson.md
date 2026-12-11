@@ -1,12 +1,10 @@
 ---
 categories:
-- blog
-date: "2010-11-02T00:00:00Z"
+- Technology
+date: '2010-11-02T00:00:00Z'
 tags:
-- jenkins
-- testlink
-- software quality
-- presentations
+- devops
+- software testing
 title: Encontro Ágil 2010 - Lighting talk about Test Automation with TestLink and
   Hudson
 ---

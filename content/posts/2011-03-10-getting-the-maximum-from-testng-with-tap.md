@@ -1,11 +1,10 @@
 ---
 categories:
-- blog
-date: "2011-03-10T00:00:00Z"
+- Technology
+date: '2011-03-10T00:00:00Z'
 tags:
-- test anything protocol
-- java
-- software quality
+- software testing
+- software development
 title: Getting the maximum from TestNG with TAP
 ---
 

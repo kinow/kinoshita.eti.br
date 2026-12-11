@@ -1,9 +1,9 @@
 ---
 categories:
-- blog
-date: "2011-12-24T00:00:00Z"
+- Technology
+date: '2011-12-24T00:00:00Z'
 tags:
-- testlink
+- software testing
 title: Listing of current projects, achievements and my New Year's resolutions
 ---
 

@@ -1,9 +1,9 @@
 ---
 categories:
-- blog
-date: "2016-04-24T00:00:00Z"
+- Technology
+date: '2016-04-24T00:00:00Z'
 tags:
-- jenkins
+- devops
 title: Using Active Choices with Role Strategy Plug-in
 ---
 

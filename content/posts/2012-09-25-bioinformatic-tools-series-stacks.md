@@ -1,7 +1,7 @@
 ---
 categories:
-- blog
-date: "2012-09-25T00:00:00Z"
+- Technology
+date: '2012-09-25T00:00:00Z'
 tags:
 - bioinformatics
 title: 'Bioinformatics tools: Stacks'

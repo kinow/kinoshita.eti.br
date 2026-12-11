@@ -1,9 +1,10 @@
 ---
 categories:
-- drawing
-date: "2017-04-21T00:00:00Z"
-note: |
-  New logo for the Apache OpenNLP project, <https://issues.apache.org/jira/browse/OPENNLP-6.>
+- art
+date: '2017-04-21T00:00:00Z'
+note: 'New logo for the Apache OpenNLP project, <https://issues.apache.org/jira/browse/OPENNLP-6.>
+
+  '
 title: Apache OpenNLP Logo
 ---
 

@@ -1,7 +1,7 @@
 ---
 categories:
-- drawing
-date: "2020-04-01T00:00:00Z"
+- art
+date: '2020-04-01T00:00:00Z'
 note: 'The royal spoonbill (Platalea regia) also known as the black-billed spoonbill,
   occurs in intertidal flats and shallows of fresh and saltwater wetlands in Australia,
   New Zealand, Indonesia, Papua New Guinea, and the Solomon Islands. It has also been

@@ -1,15 +1,14 @@
 ---
 categories:
-- blog
-date: "2021-10-01T00:00:00Z"
-note: |
-  Most workflow managers focus on the DAG. Very few support cyclic workflows.
+- Technology
+date: '2021-10-01T00:00:00Z'
+note: 'Most workflow managers focus on the DAG. Very few support cyclic workflows.
+
+  '
 tags:
-  - opensource
-  - cylc
-  - workflows
-  - python
-  - programming
+- open source
+- scientific computing
+- software development
 title: Cyclic Workflows with Cylc and StackStorm
 ---
 

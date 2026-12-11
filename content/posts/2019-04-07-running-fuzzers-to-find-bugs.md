@@ -1,16 +1,15 @@
 ---
 categories:
-- blog
-date: "2019-04-07T00:00:00Z"
+- Technology
+date: '2019-04-07T00:00:00Z'
 note: The comparison does not focus so much on how fuzzers work, which one is best
   than the other, etc. It looks only into its advertised features, whether it is maintained
   by a group or individual ([bus factor](https://en.wikipedia.org/wiki/Bus_factor)
   is always important), and the license.
 tags:
-  - opensource
-  - security
-  - programming
-  - fuzzing
+- open source
+- security
+- software testing
 title: Running fuzzers to find bugs
 ---
 

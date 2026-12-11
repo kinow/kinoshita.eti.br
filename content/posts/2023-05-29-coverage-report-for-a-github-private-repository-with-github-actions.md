@@ -1,19 +1,15 @@
 ---
-title: "Coverage report for a GitHub private repository with GitHub Actions"
-date: 2023-05-29T20:36:52+03:00
+title: Coverage report for a GitHub private repository with GitHub Actions
+date: 2023-05-29 20:36:52+03:00
 categories:
-  - opensource
-  - programming
+- technology
 tags:
-  - opensource
-  - programming
-  - coverage
-  - software quality
-  - github
-  - github actions
-  - python
+- open source
+- software testing
+- devops
+- software development
 images:
-  - '/assets/posts/2023-05-29-coverage-report-for-a-github-private-repository-with-github-actions/coverage.png'
+- /assets/posts/2023-05-29-coverage-report-for-a-github-private-repository-with-github-actions/coverage.png
 ---
 
 Normally when you add test coverage to a GitHub repository, the reporting part

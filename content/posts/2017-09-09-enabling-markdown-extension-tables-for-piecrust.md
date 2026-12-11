@@ -1,11 +1,10 @@
 ---
 categories:
-- blog
-date: "2017-09-09T00:00:00Z"
+- Technology
+date: '2017-09-09T00:00:00Z'
 tags:
-- programming
-- python
-- opensource
+- software development
+- open source
 title: Enabling Markdown Extension Tables For Piecrust
 ---
 

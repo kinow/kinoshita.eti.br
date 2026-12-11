@@ -1,9 +1,9 @@
 ---
 categories:
-- blog
-date: "2009-03-22T00:00:00Z"
+- Technology
+date: '2009-03-22T00:00:00Z'
 tags:
-- c++
+- software development
 title: Code to change your message in MSN messenger
 ---
 

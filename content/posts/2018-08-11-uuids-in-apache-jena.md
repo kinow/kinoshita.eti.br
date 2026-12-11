@@ -1,12 +1,11 @@
 ---
 categories:
-- blog
-date: "2018-08-11T00:00:00Z"
+- Technology
+date: '2018-08-11T00:00:00Z'
 tags:
-- apache software foundation
-- java
-- jena
-- opensource
+- open source
+- software development
+- semantic web
 title: UUID's in Apache Jena
 ---
 

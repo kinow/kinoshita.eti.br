@@ -1,14 +1,13 @@
 ---
 categories:
-- blog
-date: "2020-04-11T00:00:00Z"
+- Technology
+date: '2020-04-11T00:00:00Z'
 note: Notes taken while reading a piece of Apache Jena's source code.
 tags:
-- apache software foundation
-- apache jena
-- stream processing
 - open source
-- java
+- semantic web
+- data engineering
+- software development
 title: Notes on Apache Jena StreamRDFWriter
 ---
 

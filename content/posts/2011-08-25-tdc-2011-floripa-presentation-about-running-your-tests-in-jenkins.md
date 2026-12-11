@@ -1,11 +1,10 @@
 ---
 categories:
-- blog
-date: "2011-08-25T00:00:00Z"
+- Technology
+date: '2011-08-25T00:00:00Z'
 tags:
-- software quality
-- presentations
-- jenkins
+- software testing
+- devops
 title: TDC 2011 Floripa presentation about running your tests in Jenkins
 ---
 

@@ -1,12 +1,10 @@
 ---
 categories:
-- blog
-date: "2019-03-30T00:00:00Z"
+- Technology
+date: '2019-03-30T00:00:00Z'
 tags:
-- zmq
-- python
-- opensource
-- programming
+- software development
+- open source
 title: PyZMQ Basics - Part 1
 ---
 

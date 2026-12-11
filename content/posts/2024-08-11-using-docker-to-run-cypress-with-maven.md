@@ -1,12 +1,11 @@
 ---
-title: "Using Docker to run Cypress with Maven"
-date: 2024-08-11T00:02:52+03:00
+title: Using Docker to run Cypress with Maven
+date: 2024-08-11 00:02:52+03:00
 categories:
-  - programming
+- technology
 tags:
-  - containers
-  - opensource
-  - programming
+- devops
+- open source
 ---
 
 Apache Jena runs Cypress tests from Maven, which makes running everything

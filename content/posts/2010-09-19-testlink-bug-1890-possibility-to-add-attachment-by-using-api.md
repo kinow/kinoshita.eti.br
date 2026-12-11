@@ -1,11 +1,10 @@
 ---
 categories:
-- blog
-date: "2010-09-19T00:00:00Z"
+- Technology
+date: '2010-09-19T00:00:00Z'
 tags:
-- testlink
-- opensource
-- software quality
+- software testing
+- open source
 title: 'TestLink BUG-1890: Possibility to add attachment by using API'
 ---
 

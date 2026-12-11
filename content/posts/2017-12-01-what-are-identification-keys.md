@@ -1,9 +1,8 @@
 ---
 categories:
-- blog
-date: "2017-12-01T00:00:00Z"
-tags:
-- programming
+- writing
+date: '2017-12-01T00:00:00Z'
+tags: []
 title: What Are Identification Keys
 ---
 

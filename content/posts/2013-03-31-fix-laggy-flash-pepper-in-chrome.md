@@ -1,9 +1,9 @@
 ---
 categories:
-- blog
-date: "2013-03-31T00:00:00Z"
+- Technology
+date: '2013-03-31T00:00:00Z'
 tags:
-- linux
+- software development
 title: Fix laggy Flash (Pepper) in Chrome
 ---
 

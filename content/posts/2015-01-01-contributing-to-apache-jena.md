@@ -1,10 +1,10 @@
 ---
 categories:
-- blog
-date: "2015-01-01T00:00:00Z"
+- Technology
+date: '2015-01-01T00:00:00Z'
 tags:
-- jena
-- apache software foundation
+- semantic web
+- open source
 title: Contributing to Apache Jena
 ---
 

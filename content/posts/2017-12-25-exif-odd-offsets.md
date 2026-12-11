@@ -1,12 +1,10 @@
 ---
 categories:
-- blog
-date: "2017-12-25T00:00:00Z"
+- Technology
+date: '2017-12-25T00:00:00Z'
 tags:
-- programming
-- java
-- apache software foundation
-- opensource
+- software development
+- open source
 title: Exif Odd Offsets
 ---
 

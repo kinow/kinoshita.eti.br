@@ -1,11 +1,10 @@
 ---
 categories:
-- blog
-date: "2011-02-25T00:00:00Z"
+- Technology
+date: '2011-02-25T00:00:00Z'
 tags:
-- software quality
-- presentations
-- jenkins
+- software testing
+- devops
 title: 'Belgium Testing Days 2011: Manage automated tests with TestLink and Hudson/Jenkins'
 ---
 

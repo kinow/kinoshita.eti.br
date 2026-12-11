@@ -1,9 +1,9 @@
 ---
 categories:
-- blog
-date: "2013-09-29T00:00:00Z"
+- Technology
+date: '2013-09-29T00:00:00Z'
 tags:
-- apache software foundation
+- open source
 title: The Apache Way and on writing software reviews
 ---
 

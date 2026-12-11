@@ -1,9 +1,9 @@
 ---
 categories:
-- blog
-date: "2012-04-06T00:00:00Z"
+- Technology
+date: '2012-04-06T00:00:00Z'
 tags:
-- java
+- software development
 title: 'Maven site tips: Maven Fluido Skin and Javadoc class diagrams'
 ---
 

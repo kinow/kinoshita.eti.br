@@ -1,11 +1,9 @@
 ---
 categories:
-- writing
-date: "2011-05-23T00:00:00Z"
+- Technology
+date: '2011-05-23T00:00:00Z'
 tags:
-- test anything protocol
-- software quality
-- articles
+- software testing
 title: Faça seus Testes Falarem TAP (Make your Tests Speak TAP) article published
   in MundoJ, issue 47, March/April 2011
 ---

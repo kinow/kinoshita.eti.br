@@ -1,11 +1,9 @@
 ---
 categories:
-- languages
-date: "2020-08-16T00:00:00Z"
+- technology
+date: '2020-08-16T00:00:00Z'
 tags:
-- language
-- japanese
-- chinese
+- languages
 title: Finding "ryukokosho" in Taiwan
 ---
 

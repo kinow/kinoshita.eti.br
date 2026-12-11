@@ -1,10 +1,9 @@
 ---
 categories:
-- writing
-date: "2006-12-01T00:00:00Z"
+- technology
+date: '2006-12-01T00:00:00Z'
 tags:
-- fuzzy logic
-- fuzzy sets
+- artificial intelligence
 title: Conjuntos Fuzzy e Aplicações
 ---
 

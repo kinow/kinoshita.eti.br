@@ -1,10 +1,10 @@
 ---
 categories:
-- blog
-date: "2012-01-22T00:00:00Z"
+- Technology
+date: '2012-01-22T00:00:00Z'
 tags:
-- apache software foundation
-- functional programming
+- open source
+- software development
 title: Ranges in Apache Commons Functor
 ---
 

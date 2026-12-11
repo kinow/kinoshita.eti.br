@@ -1,10 +1,9 @@
 ---
 categories:
-- drawing
-date: "2017-08-03T00:00:00Z"
+- art
+date: '2017-08-03T00:00:00Z'
 tags:
-- science fiction
-- illustrations
+- literature
 title: 'My favourite Star Trek captain: Jean-Luc Picard'
 ---
 

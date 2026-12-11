@@ -1,12 +1,10 @@
 ---
 categories:
-- blog
-date: "2017-11-06T00:00:00Z"
+- Technology
+date: '2017-11-06T00:00:00Z'
 tags:
-- programming
-- java
-- opensource
-- eclipse
+- software development
+- open source
 title: Using formatter exclusions with Eclipse
 ---
 

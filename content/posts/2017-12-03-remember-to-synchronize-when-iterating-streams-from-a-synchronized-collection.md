@@ -1,11 +1,10 @@
 ---
 categories:
-- blog
-date: "2017-12-03T00:00:00Z"
+- Technology
+date: '2017-12-03T00:00:00Z'
 tags:
-- programming
-- java
-- opensource
+- software development
+- open source
 title: Remember to synchronize when iterating streams from a synchronized Collection
 ---
 

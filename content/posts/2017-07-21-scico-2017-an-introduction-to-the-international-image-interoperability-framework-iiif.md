@@ -1,7 +1,7 @@
 ---
 categories:
-- blog
-date: "2017-07-21T00:00:00Z"
+- technology
+date: '2017-07-21T00:00:00Z'
 tags:
 - iiif
 title: 'SciCo 2017: An Introduction to the International Image Interoperability Framework

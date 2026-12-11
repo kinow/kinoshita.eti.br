@@ -1,9 +1,9 @@
 ---
 categories:
-- blog
-date: "2013-10-27T00:00:00Z"
+- Technology
+date: '2013-10-27T00:00:00Z'
 tags:
-- testlink
+- software testing
 title: Missing menus in new installation of TestLink 1.9.8
 ---
 

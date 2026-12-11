@@ -1,11 +1,9 @@
 ---
 categories:
-- blog
-date: "2016-04-17T00:00:00Z"
+- Technology
+date: '2016-04-17T00:00:00Z'
 tags:
-- jenkins
-- docker
-- saltstack
+- devops
 title: Trying SaltStack with Docker
 ---
 

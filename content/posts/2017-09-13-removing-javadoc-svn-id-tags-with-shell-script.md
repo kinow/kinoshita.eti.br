@@ -1,12 +1,10 @@
 ---
 categories:
-- blog
-date: "2017-09-13T00:00:00Z"
+- Technology
+date: '2017-09-13T00:00:00Z'
 tags:
-- programming
-- shell script
-- opensource
-- apache software foundation
+- software development
+- open source
 title: Removing Javadoc SVN Id Tags with Shell Script
 ---
 

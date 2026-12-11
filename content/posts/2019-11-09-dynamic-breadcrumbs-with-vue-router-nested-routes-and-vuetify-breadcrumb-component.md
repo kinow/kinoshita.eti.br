@@ -1,10 +1,9 @@
 ---
 categories:
-- blog
-date: "2019-11-09T00:00:00Z"
+- Technology
+date: '2019-11-09T00:00:00Z'
 tags:
-- javascript
-- vuejs
+- software development
 title: Dynamic breadcrumbs with Vue Router nested routes and Vuetify Breadcrumb component
 ---
 

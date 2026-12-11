@@ -1,12 +1,12 @@
 ---
 categories:
-  - writing
-date: "2026-12-10T10:21:10"
+- technology
+date: '2026-12-10T10:21:10'
 tags:
-  - hpc
+- scientific computing
 title: The HPC Online Master's of USC and UDC Spanish Universities
 images:
-  - '/assets/posts/2026-12-09-the-hpc-online-masters-of-usc-and-udc-spanish-universities/masters_site.png'
+- /assets/posts/2026-12-09-the-hpc-online-masters-of-usc-and-udc-spanish-universities/masters_site.png
 ---
 
 I finished the [High-Performance Computing (HPC) Online master's](http://www.masterhpc.es)

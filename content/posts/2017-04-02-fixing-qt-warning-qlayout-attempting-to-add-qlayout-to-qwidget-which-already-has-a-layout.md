@@ -1,12 +1,11 @@
 ---
 categories:
-- blog
-date: "2017-04-02T00:00:00Z"
+- Technology
+date: '2017-04-02T00:00:00Z'
 tags:
-- c++
+- software development
 - krita
-- programming
-- opensource
+- open source
 title: 'Fixing Qt warning "QLayout: Attempting to add QLayout "" to QWidget "", which
   already has a layout"'
 ---

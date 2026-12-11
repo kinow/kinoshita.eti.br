@@ -1,10 +1,9 @@
 ---
 categories:
-- blog
-date: "2011-09-07T00:00:00Z"
+- Technology
+date: '2011-09-07T00:00:00Z'
 tags:
-- presentations
-- software quality
+- software testing
 title: Missed JCertif
 ---
 

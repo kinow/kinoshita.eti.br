@@ -1,12 +1,10 @@
 ---
 categories:
-- blog
-date: "2011-03-22T00:00:00Z"
+- Technology
+date: '2011-03-22T00:00:00Z'
 tags:
-- jenkins
-- testlink
-- software quality
-- articles
+- devops
+- software testing
 title: TestLink and Hudson (now Jenkins) short tutorial in Automated Software Testing
   Magazine, issue March 2011
 ---

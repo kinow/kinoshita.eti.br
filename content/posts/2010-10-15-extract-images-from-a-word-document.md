@@ -1,7 +1,7 @@
 ---
 categories:
-- blog
-date: "2010-10-15T00:00:00Z"
+- Technology
+date: '2010-10-15T00:00:00Z'
 tags:
 - visual basic
 title: Extract images from a Word document

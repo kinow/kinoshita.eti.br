@@ -1,7 +1,7 @@
 ---
 categories:
-- blog
-date: "2015-06-23T00:00:00Z"
+- Technology
+date: '2015-06-23T00:00:00Z'
 tags:
 - sensor web
 title: Modeling observation data in SOS (Sensor Observation Service)

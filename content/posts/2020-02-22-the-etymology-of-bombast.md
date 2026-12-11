@@ -1,12 +1,9 @@
 ---
 categories:
-- languages
-date: "2020-02-22T00:00:00Z"
+- technology
+date: '2020-02-22T00:00:00Z'
 tags:
-- writing
-- etymology
 - languages
-- english
 title: The etymology of bombast
 ---
 

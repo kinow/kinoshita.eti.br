@@ -1,7 +1,7 @@
 ---
 categories:
-- blog
-date: "2017-01-05T00:00:00Z"
+- Technology
+date: '2017-01-05T00:00:00Z'
 tags:
 - gis
 title: Plotting Auckland with OSMnx

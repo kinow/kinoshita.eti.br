@@ -1,12 +1,10 @@
 ---
 categories:
-- writing
-date: "2010-12-10T00:00:00Z"
+- Technology
+date: '2010-12-10T00:00:00Z'
 tags:
-- jenkins
-- testlink
-- articles
-- software quality
+- devops
+- software testing
 title: Article about TestLink and Hudson integration published
 ---
 

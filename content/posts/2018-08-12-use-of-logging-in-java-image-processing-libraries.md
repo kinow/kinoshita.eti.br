@@ -1,12 +1,11 @@
 ---
 categories:
-- blog
-date: "2018-08-12T00:00:00Z"
+- Technology
+date: '2018-08-12T00:00:00Z'
 tags:
-- apache software foundation
-- java
+- open source
+- software development
 - image processing
-- opensource
 title: Use of Logging in Java Image Processing libraries
 ---
 

@@ -1,10 +1,10 @@
 ---
 categories:
-- blog
-date: "2010-09-28T00:00:00Z"
+- Technology
+date: '2010-09-28T00:00:00Z'
 tags:
-- software quality
-- jenkins
+- software testing
+- devops
 title: New version of CCM Hudson Plugin released
 ---
 

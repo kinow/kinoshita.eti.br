@@ -1,7 +1,7 @@
 ---
 categories:
-- drawing
-date: "2020-04-03T00:00:00Z"
+- art
+date: '2020-04-03T00:00:00Z'
 note: 'The Catacombs of Paris (French: Catacombes de Paris) are underground ossuaries
   in Paris, France, which hold the remains of more than six million people in a small
   part of a tunnel network built to consolidate Paris'' ancient stone mines. Extending

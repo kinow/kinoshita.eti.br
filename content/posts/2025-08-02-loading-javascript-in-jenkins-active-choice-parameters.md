@@ -1,15 +1,14 @@
 ---
-title: "Loading JavaScript in Jenkins Active Choices parameters"
-date: 2025-08-02T21:59:52+03:00
+title: Loading JavaScript in Jenkins Active Choices parameters
+date: 2025-08-02 21:59:52+03:00
 categories:
-  - blog
+- technology
 tags:
-  - opensource
-  - java
-  - programming
-  - security
+- open source
+- software development
+- security
 images:
-  - '/assets/posts/2025-08-02-loading-javascript-in-jenkins-active-choice-parameters/no-security-result.png'
+- /assets/posts/2025-08-02-loading-javascript-in-jenkins-active-choice-parameters/no-security-result.png
 ---
 
 **Be aware that what's described here may introduce a security risk to your

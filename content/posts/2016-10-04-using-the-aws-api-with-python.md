@@ -1,10 +1,9 @@
 ---
 categories:
-- blog
-date: "2016-10-04T00:00:00Z"
+- Technology
+date: '2016-10-04T00:00:00Z'
 tags:
-- python
-- aws
+- software development
 title: Using the AWS API with Python
 ---
 

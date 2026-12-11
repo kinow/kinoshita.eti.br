@@ -1,14 +1,11 @@
 ---
 categories:
-- blog
-date: "2020-03-28T00:00:00Z"
+- Technology
+date: '2020-03-28T00:00:00Z'
 tags:
-  - javascript
-  - vuejs
-  - cylc
-  - opensource
-  - workflows
-  - programming
+- software development
+- scientific computing
+- open source
 title: Using Lumino with Vue
 ---
 

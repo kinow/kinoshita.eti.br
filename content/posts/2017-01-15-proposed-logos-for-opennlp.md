@@ -1,9 +1,8 @@
 ---
 categories:
-- drawing
-date: "2017-01-15T00:00:00Z"
+- art
+date: '2017-01-15T00:00:00Z'
 tags:
-- illustrations
 - natural language processing
 title: Proposed logos for OpenNLP
 ---

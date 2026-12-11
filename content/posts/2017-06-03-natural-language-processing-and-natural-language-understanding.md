@@ -1,10 +1,9 @@
 ---
 categories:
-- blog
-date: "2017-06-03T00:00:00Z"
+- Technology
+date: '2017-06-03T00:00:00Z'
 tags:
 - natural language processing
-- programming
 title: Natural Language Processing and Natural Language Understanding
 ---
 

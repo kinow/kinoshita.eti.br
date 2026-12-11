@@ -1,10 +1,10 @@
 ---
 categories:
-- blog
-date: "2014-08-09T00:00:00Z"
+- Technology
+date: '2014-08-09T00:00:00Z'
 tags:
-- java
-- apache software foundation
+- software development
+- open source
 - bioinformatics
 title: Strings transliteration in Java with Apache Commons Lang
 ---

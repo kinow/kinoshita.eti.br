@@ -1,9 +1,9 @@
 ---
 categories:
-- blog
-date: "2010-09-29T00:00:00Z"
+- Technology
+date: '2010-09-29T00:00:00Z'
 tags:
-- java
+- software development
 title: Jacobe Maven Plugin
 ---
 

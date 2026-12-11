@@ -1,11 +1,11 @@
 ---
 categories:
-- blog
-date: "2018-07-14T00:00:00Z"
+- Technology
+date: '2018-07-14T00:00:00Z'
 tags:
-- cylc
-- python
-- opensource
+- scientific computing
+- software development
+- open source
 title: Cylc Scheduler Internals - Part 1
 ---
 

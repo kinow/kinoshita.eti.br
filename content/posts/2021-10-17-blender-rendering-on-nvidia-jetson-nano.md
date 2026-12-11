@@ -1,9 +1,9 @@
 ---
 categories:
-- blog
-date: "2021-10-17T00:00:00Z"
+- Technology
+date: '2021-10-17T00:00:00Z'
 tags:
-- opensource
+- open source
 - blender
 title: Blender rendering on NVIDIA Jetson Nano
 ---

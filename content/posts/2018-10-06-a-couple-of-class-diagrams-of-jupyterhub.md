@@ -1,13 +1,11 @@
 ---
 categories:
-- blog
-date: "2018-10-06T00:00:00Z"
+- Technology
+date: '2018-10-06T00:00:00Z'
 tags:
-  - python
-  - cylc
-  - opensource
-  - workflows
-  - programming
+- software development
+- scientific computing
+- open source
 title: A couple of class diagrams of JupyterHub
 ---
 

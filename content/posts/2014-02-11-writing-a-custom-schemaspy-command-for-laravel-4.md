@@ -1,9 +1,9 @@
 ---
 categories:
-- blog
-date: "2014-02-11T00:00:00Z"
+- Technology
+date: '2014-02-11T00:00:00Z'
 tags:
-- php
+- software development
 title: Writing a custom SchemaSpy command for Laravel 4
 ---
 

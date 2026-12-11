@@ -1,10 +1,9 @@
 ---
 categories:
-- blog
-date: "2011-06-04T00:00:00Z"
+- Technology
+date: '2011-06-04T00:00:00Z'
 tags:
-- test anything protocol
-- software quality
+- software testing
 title: A comparison of TAP (Test Anything Protocol) and SubUnit
 ---
 

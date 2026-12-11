@@ -1,12 +1,10 @@
 ---
 categories:
-- blog
-date: "2016-07-17T00:00:00Z"
+- Technology
+date: '2016-07-17T00:00:00Z'
 tags:
-- skosmos
-- vocabulary server
-- translation
 - semantic web
+- languages
 title: Reasons for having pt and pt-BR in a software
 ---
 

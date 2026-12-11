@@ -1,10 +1,9 @@
 ---
 categories:
-- writing
-date: "2010-09-03T00:00:00Z"
+- Technology
+date: '2010-09-03T00:00:00Z'
 tags:
-- articles
-- software quality
+- software testing
 title: Article about metrics and code analysis published
 ---
 

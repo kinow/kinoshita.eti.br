@@ -1,13 +1,14 @@
 ---
-title: "Prado Museum visit: favorite sculptures"
-date: 2025-04-26T11:27:52+03:00
+title: 'Prado Museum visit: favorite sculptures'
+date: 2025-04-26 11:27:52+03:00
 categories:
-  - art
+- art
 tags:
-  - museum
-  - sculpting
+- museum
+- sculpture
 images:
-  - '/assets/posts/2025-04-26-prado-museum-visit-favorite-sculptures/Busto masculino en una urna.jpg'
+- /assets/posts/2025-04-26-prado-museum-visit-favorite-sculptures/Busto masculino
+  en una urna.jpg
 ---
 
 I visited the Prado Museum, in Madrid, for the first time a few weeks ago.

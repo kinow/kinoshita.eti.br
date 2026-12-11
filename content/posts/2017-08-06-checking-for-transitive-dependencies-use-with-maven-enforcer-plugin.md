@@ -1,12 +1,10 @@
 ---
 categories:
-- blog
-date: "2017-08-06T00:00:00Z"
+- Technology
+date: '2017-08-06T00:00:00Z'
 tags:
-- java
-- programming
-- opensource
-- maven
+- software development
+- open source
 title: Checking for transitive dependencies use with Maven Enforcer Plug-in
 ---
 

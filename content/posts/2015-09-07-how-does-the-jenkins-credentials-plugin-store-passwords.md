@@ -1,9 +1,9 @@
 ---
 categories:
-- blog
-date: "2015-09-07T00:00:00Z"
+- Technology
+date: '2015-09-07T00:00:00Z'
 tags:
-- jenkins
+- devops
 - security
 title: How does the Jenkins Credentials Plug-in store passwords?
 ---

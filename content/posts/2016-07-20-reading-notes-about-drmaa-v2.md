@@ -1,10 +1,9 @@
 ---
 categories:
-- blog
-date: "2016-07-20T00:00:00Z"
+- Technology
+date: '2016-07-20T00:00:00Z'
 tags:
-- programming
-- hpc
+- scientific computing
 title: Reading notes about DRMAA v2
 ---
 

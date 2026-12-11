@@ -1,16 +1,14 @@
 ---
 categories:
-- blog
-date: "2018-08-18T00:00:00Z"
+- Technology
+date: '2018-08-18T00:00:00Z'
 note: 'NB: this is a post to remember things, not really expecting to give someone
   enough information to be able to hack the Cylc Scheduler (though you can and would
   have fun!).'
 tags:
-  - cylc
-  - python
-  - opensource
-  - workflows
-  - programming
+- scientific computing
+- software development
+- open source
 title: Cylc Scheduler Internals - Part 3
 ---
 

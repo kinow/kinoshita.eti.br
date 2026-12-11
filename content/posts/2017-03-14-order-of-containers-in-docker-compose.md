@@ -1,9 +1,9 @@
 ---
 categories:
-- blog
-date: "2017-03-14T00:00:00Z"
+- Technology
+date: '2017-03-14T00:00:00Z'
 tags:
-- docker
+- devops
 title: Order of containers in Docker Compose
 ---
 

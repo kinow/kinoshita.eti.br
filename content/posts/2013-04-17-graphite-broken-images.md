@@ -1,10 +1,10 @@
 ---
 categories:
-- blog
-date: "2013-04-17T00:00:00Z"
+- Technology
+date: '2013-04-17T00:00:00Z'
 tags:
 - monitoring
-- python
+- software development
 title: 'Graphite: Broken images'
 ---
 

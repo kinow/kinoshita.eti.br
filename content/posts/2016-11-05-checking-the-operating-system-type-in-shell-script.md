@@ -1,9 +1,9 @@
 ---
 categories:
-- blog
-date: "2016-11-05T00:00:00Z"
+- Technology
+date: '2016-11-05T00:00:00Z'
 tags:
-- shell script
+- software development
 title: Checking the operating system type in shell script
 ---
 

@@ -1,11 +1,10 @@
 ---
 categories:
-- blog
-date: "2011-10-23T00:00:00Z"
+- Technology
+date: '2011-10-23T00:00:00Z'
 tags:
-- testlink
-- java
-- software quality
+- software testing
+- software development
 title: 'Practical test doubles: adding stubs to TestLink Java API'
 ---
 

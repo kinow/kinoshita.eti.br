@@ -1,9 +1,9 @@
 ---
 categories:
-- blog
-date: "2017-03-15T00:00:00Z"
+- Technology
+date: '2017-03-15T00:00:00Z'
 tags:
-- aws
+- software development
 - natural language processing
 title: Using Google Natural Language API in an AWS Elastic Beanstalk application
 ---

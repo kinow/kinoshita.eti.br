@@ -1,13 +1,11 @@
 ---
 categories:
-- blog
-date: "2018-04-28T00:00:00Z"
+- Technology
+date: '2018-04-28T00:00:00Z'
 tags:
-- jena
-- apache software foundation
-- java
-- sparql
-- opensource
+- semantic web
+- open source
+- software development
 title: Learning more about SPARQL and Jena internals
 ---
 

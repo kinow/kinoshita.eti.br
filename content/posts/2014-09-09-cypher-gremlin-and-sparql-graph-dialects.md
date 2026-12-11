@@ -1,10 +1,9 @@
 ---
 categories:
-- blog
-date: "2014-09-09T00:00:00Z"
+- Technology
+date: '2014-09-09T00:00:00Z'
 tags:
-- graphs
-- programming
+- data
 title: 'Cypher, Gremlin and SPARQL: Graph dialects'
 ---
 

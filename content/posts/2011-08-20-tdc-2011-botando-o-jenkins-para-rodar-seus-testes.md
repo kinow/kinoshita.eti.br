@@ -1,11 +1,11 @@
 ---
 categories:
-- blog
-date: "2011-08-20T00:00:00Z"
+- Technology
+date: '2011-08-20T00:00:00Z'
 tags:
-- testlink
-- jenkins
-- opensource
+- software testing
+- devops
+- open source
 title: The Developers Conference (TDC) 2011 Botando o Jenkins para rodar seus testes
 ---
 

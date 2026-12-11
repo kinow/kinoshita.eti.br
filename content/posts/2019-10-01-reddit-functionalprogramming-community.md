@@ -1,7 +1,7 @@
 ---
 categories:
-- blog
-date: "2019-10-01T00:00:00Z"
+- writing
+date: '2019-10-01T00:00:00Z'
 tags:
 - reddit
 - functionalprogramming

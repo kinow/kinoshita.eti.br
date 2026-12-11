@@ -1,9 +1,9 @@
 ---
 categories:
-- blog
-date: "2011-06-15T00:00:00Z"
+- Technology
+date: '2011-06-15T00:00:00Z'
 tags:
-- perl
+- software development
 title: 'Why am I learning Perl? '
 ---
 

@@ -1,12 +1,10 @@
 ---
 categories:
-- blog
-date: "2016-02-27T00:00:00Z"
+- Technology
+date: '2016-02-27T00:00:00Z'
 tags:
-- software quality
-- fuzzing
+- software testing
 - security
-- software quality
 title: Learning afl and testing MapServer
 ---
 

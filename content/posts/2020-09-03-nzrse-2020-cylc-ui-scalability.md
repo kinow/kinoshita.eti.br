@@ -1,10 +1,9 @@
 ---
 categories:
-- blog
-date: "2020-09-03T00:00:00Z"
+- Technology
+date: '2020-09-03T00:00:00Z'
 tags:
-- cylc
-- presentations
+- scientific computing
 title: NZRSE 2020 Cylc UI Scalability
 ---
 

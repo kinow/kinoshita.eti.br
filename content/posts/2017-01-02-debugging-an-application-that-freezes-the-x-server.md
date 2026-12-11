@@ -1,12 +1,11 @@
 ---
 categories:
-- blog
-date: "2017-01-02T00:00:00Z"
+- Technology
+date: '2017-01-02T00:00:00Z'
 tags:
-- c++
+- software development
 - krita
-- opensource
-- programming
+- open source
 title: Debugging an application that freezes the X server
 ---
 

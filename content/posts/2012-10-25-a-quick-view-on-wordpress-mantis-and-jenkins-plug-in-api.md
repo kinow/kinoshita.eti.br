@@ -1,10 +1,10 @@
 ---
 categories:
-- blog
-date: "2012-10-25T00:00:00Z"
+- Technology
+date: '2012-10-25T00:00:00Z'
 tags:
-- jenkins
-- testlink
+- devops
+- software testing
 title: A quick view on Wordpress, Mantis and Jenkins plug-in API
 ---
 

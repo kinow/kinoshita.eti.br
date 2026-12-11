@@ -1,12 +1,11 @@
 ---
 categories:
-- languages
-date: "2020-05-23T00:00:00Z"
+- technology
+date: '2020-05-23T00:00:00Z'
 note: RIP Shimura Ken, 20 February 1950 – 29 March 2020. Spoiler alert for the Jailbreak
   story 脱獄物語.
 tags:
-- language
-- japanese
+- languages
 - shimura ken
 title: Learning new vocabulary with Shimura Ken Jailbreak story
 ---

@@ -1,9 +1,10 @@
 ---
 categories:
-- drawing
-date: "2012-02-02T00:00:00Z"
-note: |
-  Logo for a Brazilian technology startup.
+- art
+date: '2012-02-02T00:00:00Z'
+note: 'Logo for a Brazilian technology startup.
+
+  '
 title: TupiLabs logo
 ---
 

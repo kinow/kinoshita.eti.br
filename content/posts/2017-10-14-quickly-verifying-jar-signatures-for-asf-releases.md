@@ -1,13 +1,11 @@
 ---
 categories:
-- blog
-date: "2017-10-14T00:00:00Z"
+- Technology
+date: '2017-10-14T00:00:00Z'
 tags:
-- programming
-- shell script
+- software development
 - security
-- opensource
-- apache software foundation
+- open source
 title: Quickly Verifying jar Signatures For ASF Releases
 ---
 

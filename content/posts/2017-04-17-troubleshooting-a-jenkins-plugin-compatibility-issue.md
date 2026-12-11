@@ -1,12 +1,11 @@
 ---
 categories:
-- blog
-date: "2017-04-17T00:00:00Z"
+- Technology
+date: '2017-04-17T00:00:00Z'
 tags:
-- jenkins
-- java
-- programming
-- opensource
+- devops
+- software development
+- open source
 title: Troubleshooting a Jenkins Plug-in compatibility issue
 ---
 

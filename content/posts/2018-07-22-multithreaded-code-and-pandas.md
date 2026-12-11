@@ -1,11 +1,10 @@
 ---
 categories:
-- blog
-date: "2018-07-22T00:00:00Z"
+- Technology
+date: '2018-07-22T00:00:00Z'
 tags:
-- python
-- pandas
-- opensource
+- software development
+- open source
 title: Multithreaded code and Pandas
 ---
 

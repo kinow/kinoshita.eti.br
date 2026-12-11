@@ -1,13 +1,11 @@
 ---
 categories:
-- blog
-date: "2017-09-01T00:00:00Z"
+- Technology
+date: '2017-09-01T00:00:00Z'
 format: markdown
 tags:
-- java
-- programming
-- opensource
-- apache software foundation
+- software development
+- open source
 title: Finding Base64 implementations in Apache Software Foundation projects
 ---
 

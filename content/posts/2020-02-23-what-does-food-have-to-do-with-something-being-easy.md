@@ -1,12 +1,9 @@
 ---
 categories:
-- languages
-date: "2020-02-23T00:00:00Z"
+- technology
+date: '2020-02-23T00:00:00Z'
 tags:
-- writing
-- etymology
 - languages
-- english
 title: What does food have to do with something being easy?
 ---
 

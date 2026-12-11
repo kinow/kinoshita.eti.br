@@ -1,9 +1,9 @@
 ---
 categories:
-- blog
-date: "2009-03-06T00:00:00Z"
+- Technology
+date: '2009-03-06T00:00:00Z'
 tags:
-- java
+- software development
 title: Displaying Japanese characters in Java Swing
 ---
 

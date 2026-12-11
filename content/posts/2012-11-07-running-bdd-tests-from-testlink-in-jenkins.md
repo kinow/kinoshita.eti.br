@@ -1,11 +1,10 @@
 ---
 categories:
-- blog
-date: "2012-11-07T00:00:00Z"
+- Technology
+date: '2012-11-07T00:00:00Z'
 tags:
-- testlink
-- jenkins
-- software quality
+- software testing
+- devops
 title: Running BDD tests from TestLink in Jenkins
 ---
 

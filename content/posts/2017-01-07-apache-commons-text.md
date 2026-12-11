@@ -1,11 +1,10 @@
 ---
 categories:
-- blog
-date: "2017-01-07T00:00:00Z"
+- Technology
+date: '2017-01-07T00:00:00Z'
 tags:
-- java
-- programming
-- apache software foundation
+- software development
+- open source
 title: Apache Commons Text
 ---
 

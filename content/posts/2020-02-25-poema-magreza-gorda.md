@@ -1,10 +1,9 @@
 ---
 categories:
 - writing
-date: "2020-02-25T00:00:00Z"
+date: '2020-02-25T00:00:00Z'
 tags:
-- writing
-- portuguese
+- languages
 - poetry
 title: 'Poema: Magreza gorda'
 ---

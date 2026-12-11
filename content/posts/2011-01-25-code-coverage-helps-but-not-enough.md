@@ -1,9 +1,9 @@
 ---
 categories:
-- blog
-date: "2011-01-25T00:00:00Z"
+- Technology
+date: '2011-01-25T00:00:00Z'
 tags:
-- software quality
+- software testing
 title: Code coverage helps, but it's not enough
 ---
 

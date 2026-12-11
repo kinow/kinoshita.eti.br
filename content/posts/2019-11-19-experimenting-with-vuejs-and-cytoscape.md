@@ -1,16 +1,12 @@
 ---
 categories:
-- blog
-date: "2019-11-19T00:00:00Z"
+- Technology
+date: '2019-11-19T00:00:00Z'
 tags:
-  - javascript
-  - vuejs
-  - cylc
-  - cytoscape
-  - graph
-  - workflows
-  - programming
-  - opensource
+- software development
+- scientific computing
+- data
+- open source
 title: Experimenting with Vuejs and Cytoscape
 ---
 

@@ -1,11 +1,11 @@
 ---
 categories:
-- writing
-date: "2011-02-14T00:00:00Z"
+- Technology
+date: '2011-02-14T00:00:00Z'
 tags:
-- testlink
-- jenkins
-- opensource
+- software testing
+- devops
+- open source
 title: Belgium Testing Days (BTD) 2011 How To Automate Tests Using Testlink And Hudson
 ---
 

@@ -1,14 +1,13 @@
 ---
-title: "Migrating the Jena editor from CodeMirror 5 to 6"
-date: 2025-06-25T09:38:52+03:00
+title: Migrating the Jena editor from CodeMirror 5 to 6
+date: 2025-06-25 09:38:52+03:00
 categories:
-  - blog
+- Technology
 tags:
-  - opensource
-  - javascript
-  - programming
+- open source
+- software development
 images:
-  - '/assets/posts/2025-06-28-migrating-the-jena-editor-from-codemirror-5-to-6/01.png'
+- /assets/posts/2025-06-28-migrating-the-jena-editor-from-codemirror-5-to-6/01.png
 ---
 
 On October last year, Dependabot's bot sent Apache Jena [a pull request](https://github.com/apache/jena/pull/2789)

@@ -1,12 +1,10 @@
 ---
 categories:
-- blog
-date: "2017-05-15T00:00:00Z"
+- Technology
+date: '2017-05-15T00:00:00Z'
 tags:
-- apache software foundation
-- java
-- opensource
-- programming
+- open source
+- software development
 title: When you don't realize you need a Comparable
 ---
 

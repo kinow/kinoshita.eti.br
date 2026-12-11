@@ -1,10 +1,10 @@
 ---
 categories:
-- blog
-date: "2019-09-22T00:00:00Z"
+- Technology
+date: '2019-09-22T00:00:00Z'
 tags:
-- python
-- cylc
+- software development
+- scientific computing
 title: Cylc videos
 ---
 

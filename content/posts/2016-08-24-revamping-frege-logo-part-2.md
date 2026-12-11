@@ -1,10 +1,8 @@
 ---
 categories:
-- drawing
-date: "2016-08-24T00:00:00Z"
-tags:
-- programming
-- illustrations
+- art
+date: '2016-08-24T00:00:00Z'
+tags: []
 title: Revamping Frege logo - part 2
 ---
 

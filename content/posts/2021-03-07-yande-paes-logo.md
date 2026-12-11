@@ -1,14 +1,14 @@
 ---
 categories:
-  - drawing
-date: "2021-03-07T00:00:00Z"
-note: |
-  Logo design for a bakery in São Paulo, Brazil.
-title: "Logo design: Yandê Artisanal Bakery"
-tags:
-  - arts
+- art
+date: '2021-03-07T00:00:00Z'
+note: 'Logo design for a bakery in São Paulo, Brazil.
+
+  '
+title: 'Logo design: Yandê Artisanal Bakery'
+tags: []
 aliases:
-  - "/2021/03/07/yandê-pães-logo.html"
+- /2021/03/07/yandê-pães-logo.html
 ---
 
 I first sketched this logo by hand and then developed it further in **Inkscape** for

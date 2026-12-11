@@ -1,11 +1,10 @@
 ---
 categories:
-- blog
-date: "2011-12-30T00:00:00Z"
+- Technology
+date: '2011-12-30T00:00:00Z'
 tags:
-- jenkins
-- test anything protocol
-- software quality
+- devops
+- software testing
 title: Testing shell code and producing TAP using Jenkins?
 ---
 

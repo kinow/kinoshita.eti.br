@@ -1,10 +1,9 @@
 ---
 categories:
-- writing
-date: "2012-09-25T00:00:00Z"
+- Technology
+date: '2012-09-25T00:00:00Z'
 tags:
-- software quality
-- articles
+- software testing
 title: 'Paper: Patterns for Introducing a Superclass for Test Classes'
 ---
 

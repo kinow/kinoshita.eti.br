@@ -1,11 +1,11 @@
 ---
 categories:
-- blog
-date: "2012-10-16T00:00:00Z"
+- Technology
+date: '2012-10-16T00:00:00Z'
 tags:
-- jenkins
-- c++
-- test anything protocol
+- devops
+- software development
+- software testing
 title: Adding coverage reports in Jenkins with GoogleTest and gcovr
 ---
 

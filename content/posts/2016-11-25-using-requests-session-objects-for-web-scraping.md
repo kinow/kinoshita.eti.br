@@ -1,9 +1,9 @@
 ---
 categories:
-- blog
-date: "2016-11-25T00:00:00Z"
+- Technology
+date: '2016-11-25T00:00:00Z'
 tags:
-- python
+- software development
 title: Using Requests Session Objects for web scraping
 ---
 

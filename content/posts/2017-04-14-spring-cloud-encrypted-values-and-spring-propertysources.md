@@ -1,11 +1,10 @@
 ---
 categories:
-- blog
-date: "2017-04-14T00:00:00Z"
+- Technology
+date: '2017-04-14T00:00:00Z'
 tags:
-- java
-- programming
-- opensource
+- software development
+- open source
 title: Spring Cloud encrypted values and Spring PropertySources
 ---
 

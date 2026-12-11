@@ -1,10 +1,9 @@
 ---
 categories:
-- blog
-date: "2017-02-28T00:00:00Z"
+- Technology
+date: '2017-02-28T00:00:00Z'
 tags:
-- go
-- aws
+- software development
 - security
 title: Using AWS MFA without a mobile phone
 ---

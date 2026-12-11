@@ -1,12 +1,11 @@
 ---
 categories:
-- blog
-date: "2017-06-14T00:00:00Z"
+- Technology
+date: '2017-06-14T00:00:00Z'
 tags:
-- python
-- programming
+- software development
 - natural language processing
-- opensource
+- open source
 title: How to remove the signature from e-mails with NLP?
 ---
 
