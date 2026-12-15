@@ -1,10 +1,36 @@
-<div id="portfolio">
-  {{ with .Page.Params.portfolio }}
-    {{ $baseurl := .baseurl }}
-    {{ range .entries}}
-    <a href="{{ $baseurl }}/{{ .name }}" target="_blank" rel="noopener noreferrer">
-      <img loading="lazy" src="{{ $baseurl }}/{{ .name }}" alt="{{ .caption }}" />
-    </a>
-    {{ end }}
+{{- with .Page.Params.portfolio -}}
+{{ $baseurl := .baseurl }}
+
+<div class="portfolio">
+  {{ range .categories }}
+  <section class="portfolio-category">
+
+    <h2>{{ .name }}</h2>
+
+    <div class="portfolio-gallery">
+      {{ range .entries }}
+      <figure class="portfolio-item">
+        <a href="{{ $baseurl }}/{{ .name }}"
+           target="_blank"
+           rel="noopener noreferrer">
+          <img
+                  loading="lazy"
+                  src="{{ $baseurl }}/{{ .name }}"
+                  alt="{{ .caption }}"
+          />
+        </a>
+
+        <figcaption>
+          <span class="portfolio-title">{{ .caption }}</span>
+          {{ with .description }}
+          <span class="portfolio-description">{{ . }}</span>
+          {{ end }}
+        </figcaption>
+      </figure>
+      {{ end }}
+    </div>
+
+  </section>
   {{ end }}
 </div>
+{{- end -}}
