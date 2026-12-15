@@ -1,10 +1,10 @@
 ---
-title: "Software I Use"
+title: "The software I use"
 description: "A collection of software that I use regularly."
 date: "2026-12-10T22:57:55Z"
 ---
 
-This is a living list of the software and tools I use regularly, primarily on Linux.
+This is a list of the software and tools I use regularly, primarily on Linux.
 
 ## Operating System & Desktop
 

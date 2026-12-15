@@ -73,6 +73,7 @@ programming and, or, arts.
 
 - [Curriculum Vitae](cv.pdf) (PDF)
 - [Software that I use](/about/software/)
+- [Hardware that I use](/about/hardware/)
 
 External links:
 
