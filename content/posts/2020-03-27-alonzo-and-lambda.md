@@ -8,6 +8,8 @@ note: Alonzo Church was an American mathematician and logician who made major co
   of the Entscheidungsproblem, Frege–Church ontology, and the Church–Rosser theorem.
   He also worked on philosophy of language.
 title: Alonzo and Lambda
+tags:
+  - Editorial illustration
 ---
 
 Drawn from photo as reference, with Pentel ink brush.

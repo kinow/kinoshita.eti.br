@@ -4,6 +4,7 @@ categories:
 date: '2016-04-19T00:00:00Z'
 tags: []
 title: 'Drawing: Kumamoto Kenjinkai mascot'
+hidden: true
 ---
 
 {{< showimage

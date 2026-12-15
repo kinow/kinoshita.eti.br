@@ -4,6 +4,7 @@ categories:
 date: '2016-12-19T00:00:00Z'
 tags: []
 title: 'Drawing sketch: Uh!'
+hidden: true
 ---
 
 Sketch.

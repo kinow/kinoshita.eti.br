@@ -4,6 +4,7 @@ categories:
 date: '2017-06-27T00:00:00Z'
 tags: []
 title: Drawing Archer
+hidden: true
 ---
 
 Archer, from [redditgetsdrawn](https://www.reddit.com/r/redditgetsdrawn/comments/4cwiyf/flinging_arrows_in_humid_louisiana_yesterday_my/).

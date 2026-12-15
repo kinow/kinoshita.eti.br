@@ -6,6 +6,7 @@ tags:
 - drawing
 - illustration
 title: Sketchbook page 151
+hidden: true
 ---
 
 Page 151 of my sketchbook, about the [pacará](https://es.wikipedia.org/wiki/Enterolobium_contortisiliquum), or "oreja de negro".

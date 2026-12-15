@@ -4,8 +4,7 @@ date: 2025-04-26 11:27:52+03:00
 categories:
 - art
 tags:
-- museum
-- sculpture
+- Museums
 images:
 - /assets/posts/2025-04-26-prado-museum-visit-favorite-sculptures/Busto masculino
   en una urna.jpg

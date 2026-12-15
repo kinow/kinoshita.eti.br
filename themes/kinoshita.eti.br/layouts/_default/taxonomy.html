@@ -6,7 +6,7 @@
 
     <h1>{{ .Title }}</h1>
 
-    {{ range .Data.Pages }}
+    {{ range where .Data.Pages "Params.hidden" "ne" true }}
     <div class="post-link">
         <a class="title" href="{{ .Permalink }}">{{- .Title -}}</a>
         {{- partial "metadata.html" . -}}

@@ -3,8 +3,7 @@ categories:
 - art
 date: '2019-02-16T00:00:00Z'
 tags:
-- digital art
-- open source
+- Logos
 title: Creating a logo in Inkscape - process
 ---
 

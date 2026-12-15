@@ -2,9 +2,7 @@
 categories:
 - Technology
 date: '2021-10-01T00:00:00Z'
-note: 'Most workflow managers focus on the DAG. Very few support cyclic workflows.
-
-  '
+note: 'Most workflow managers focus on the DAG. Very few support cyclic workflows.'
 tags:
 - open source
 - scientific computing

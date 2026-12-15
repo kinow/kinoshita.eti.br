@@ -2,10 +2,10 @@
 categories:
 - art
 date: '2012-02-02T00:00:00Z'
-note: 'Logo for a Brazilian technology startup.
-
-  '
+note: 'Logo for a Brazilian technology startup.'
 title: TupiLabs logo
+tags:
+  - Logos
 ---
 
 Logo created on Macromedia Freehand MX.

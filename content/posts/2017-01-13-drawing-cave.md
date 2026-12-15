@@ -4,6 +4,7 @@ categories:
 date: '2017-01-13T00:00:00Z'
 tags: []
 title: Drawing Cave
+hidden: true
 ---
 
 <div class='row'>

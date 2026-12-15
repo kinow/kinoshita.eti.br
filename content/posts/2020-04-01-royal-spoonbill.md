@@ -11,6 +11,7 @@ note: 'The royal spoonbill (Platalea regia) also known as the black-billed spoon
   royal spoonbill is evaluated as Least Concern on the IUCN Red List of Threatened
   Species. '
 title: Royal Spoonbill
+hidden: true
 ---
 
 <img src="/assets/pages/art/images/royal-spoonbill.png">

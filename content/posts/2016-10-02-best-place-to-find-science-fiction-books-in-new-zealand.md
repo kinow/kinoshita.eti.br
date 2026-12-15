@@ -1,9 +1,9 @@
 ---
 categories:
-- writing
+  - writing
 date: '2016-10-02T00:00:00Z'
 tags:
-- literature
+  - Books
 title: Best place to find science fiction books in New Zealand
 ---
 

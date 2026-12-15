@@ -2,9 +2,8 @@
 categories:
 - art
 date: '2021-04-06T00:00:00Z'
-note: 'Pebeo gouaches, Faber Castell SB pitt pen, and GIMP for post-processing.
-
-  '
+note: 'Pebeo gouaches, Faber Castell SB pitt pen, and GIMP for post-processing.'
+hidden: true
 tags:
 - painting
 - drawing

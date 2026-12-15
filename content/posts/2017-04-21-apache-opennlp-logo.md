@@ -2,10 +2,10 @@
 categories:
 - art
 date: '2017-04-21T00:00:00Z'
-note: 'New logo for the Apache OpenNLP project, <https://issues.apache.org/jira/browse/OPENNLP-6.>
-
-  '
+note: 'New logo for the Apache OpenNLP project, <https://issues.apache.org/jira/browse/OPENNLP-6.>'
 title: Apache OpenNLP Logo
+tags:
+  - Logos
 ---
 
 This project was completed combining an idea of Koji Sekiguchi.

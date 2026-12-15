@@ -3,7 +3,7 @@ categories:
 - art
 date: '2017-01-15T00:00:00Z'
 tags:
-- natural language processing
+- Logos
 title: Proposed logos for OpenNLP
 ---
 

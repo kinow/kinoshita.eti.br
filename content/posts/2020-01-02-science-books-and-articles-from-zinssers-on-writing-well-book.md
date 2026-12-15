@@ -2,7 +2,8 @@
 categories:
 - writing
 date: '2020-01-02T00:00:00Z'
-tags: []
+tags:
+  - Writing
 title: Science books and articles from Zinsser's "On Writing Well" book
 ---
 

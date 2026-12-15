@@ -8,6 +8,7 @@ note: 'The Catacombs of Paris (French: Catacombes de Paris) are underground ossu
   south from the Barrière d''Enfer ("Gate of Hell") former city gate, this ossuary
   was created as part of the effort to eliminate the city''s overflowing cemeteries.'
 title: Green Skull
+hidden: true
 ---
 
 <img src="/assets/pages/art/images/green-skull-full.png">

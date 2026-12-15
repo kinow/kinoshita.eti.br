@@ -7,6 +7,7 @@ note: Lead vocalist of Terra Celta band, Elcio. Terra Celta ("Celtic Land") is a
   are noted for making Celtic rock in Portuguese language (initially English), with
   often humorous lyrics.
 title: Terra Celta, Elcio
+hidden: true
 ---
 
 <img src="/assets/pages/art/images/terra_celta_s_vocal_elcio_by_kinow-dau42sh.png">

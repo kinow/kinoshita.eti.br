@@ -1,9 +1,10 @@
 ---
 categories:
-- writing
+  - writing
 date: "2020-06-21T00:00:00Z"
 tags:
-- sao paulo
+  - sao paulo
+  - poetry
 title: 'Poema: São Paulo e seus cabos'
 ---
 

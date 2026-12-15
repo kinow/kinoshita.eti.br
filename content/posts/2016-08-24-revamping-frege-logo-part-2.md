@@ -2,7 +2,8 @@
 categories:
 - art
 date: '2016-08-24T00:00:00Z'
-tags: []
+tags:
+  - Logos
 title: Revamping Frege logo - part 2
 ---
 

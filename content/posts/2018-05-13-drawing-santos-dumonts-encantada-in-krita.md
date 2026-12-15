@@ -6,6 +6,7 @@ tags:
 - open source
 - krita
 title: Drawing Santos Dumont's "Encantada" in Krita
+hidden: true
 ---
 
 With Krita 4.x released, and the [Krita monthly challenge](https://forum.kde.org/viewtopic.php?f=277&t=152338&p=398403#p398403)

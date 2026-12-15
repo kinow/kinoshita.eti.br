@@ -1,10 +1,10 @@
 ---
 categories:
-- writing
+  - writing
 date: '2019-10-01T00:00:00Z'
 tags:
-- reddit
-- functionalprogramming
+  - Reddit
+  - Functional programming
 title: Reddit r/functionalprogramming community
 ---
 

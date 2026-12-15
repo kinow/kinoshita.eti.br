@@ -2,9 +2,7 @@
 categories:
 - art
 date: '2021-03-11T00:00:00Z'
-note: 'Inkscape, 3 hours.
-
-  '
+note: 'Inkscape, 3 hours.'
 tags:
 - digital art
 title: Low poly in Inkscape

@@ -1,9 +1,9 @@
 ---
 categories:
-- writing
+  - writing
 date: "2008-06-17T00:00:00Z"
 tags:
-- new zealand
+  - Writing
 title: Tea with milk?
 ---
 
@@ -23,7 +23,7 @@ Me: “Ok”
 Daniel: “Sweet”.
 
 Experimentei chá preto com leite. E achei fantástico. Também experimentei outra bebida, mas não lembro o nome.
-Era algo como leite, água e achocolatado. Mas como o chá preto não há. 
+Era algo como leite, água e achocolatado. Mas como o chá preto não há.
 
 Pesquisas de um grupo alemão afirmam que a adição de leite ao chá preto reduz seu efeito benéfico ao coração.
 Bem, verdade ou não, é muito bom. 
