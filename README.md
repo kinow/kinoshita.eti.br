@@ -18,6 +18,21 @@ This website is built using [Hugo](https://github.com/gohugoio/). Hugo is a Go
 tool, but the custom code added to this website is written using JavaScript,
 SCSS, CSS, HTML, and Python for Jupyter notebooks and general scripting.
 
+```bash
+$ hugo server --disableFastRender --noHTTPCache --forceSyncStatic
+```
+
+To add new content:
+
+```bash
+(
+  TITLE="My post's title"
+  hugo new content "posts/$(date +%Y-%m-%d)-$(echo "$TITLE" \
+    | tr '[:upper:]' '[:lower:]' \
+    | sed -E "s/'//g; s/[^a-z0-9]+/-/g; s/^-|-$//g").md"
+)
+```
+
 ## License
 
 Parts of the blog and source code are licensed under the Commons Creative Attribution 4.0 International (CC BY 4.0).
