@@ -19,7 +19,7 @@ tool, but the custom code added to this website is written using JavaScript,
 SCSS, CSS, HTML, and Python for Jupyter notebooks and general scripting.
 
 ```bash
-$ hugo server --disableFastRender --noHTTPCache --forceSyncStatic
+$ hugo server --disableFastRender --noHTTPCache --forceSyncStatic --buildDrafts
 ```
 
 To add new content:
