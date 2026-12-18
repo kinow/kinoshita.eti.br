@@ -1,0 +1,45 @@
+.photo-gallery {
+  --columns: 3;
+  --mobile-columns: 2;
+  --gap: 12px;
+  --mobile-gap: 8px;
+  --aspect-ratio: 4 / 3;
+
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+
+  figure {
+    flex: 0 0 calc((100% - (var(--columns) - 1) * var(--gap)) / var(--columns));
+  }
+
+  gap: var(--gap);
+  margin: 2rem 0;
+
+  figure {
+    margin: 0;
+    min-width: 0;
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    aspect-ratio: var(--aspect-ratio);
+    object-fit: cover;
+    border-radius: 4px;
+  }
+
+  figcaption {
+    font-size: 0.8rem;
+    text-align: center;
+    margin-top: 0.4rem;
+  }
+
+  @media (max-width: 600px) {
+    figure {
+      flex-basis: calc((100% - (var(--mobile-columns) - 1) * var(--mobile-gap)) / var(--mobile-columns));
+    }
+
+    gap: var(--mobile-gap);
+  }
+}
