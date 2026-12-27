@@ -1,4 +1,5 @@
 name: GitHub Pages
+
 on:
   push:
     paths-ignore:
@@ -13,23 +14,32 @@ on:
     branches:
       - master
   workflow_dispatch:
+
 jobs:
   build_and_deploy:
     runs-on: ubuntu-latest
+
     steps:
       - name: SCM
         uses: actions/checkout@v7
-      - name: Setup Hugo
-        uses: peaceiris/actions-hugo@v3
+
+      - name: Setup Hugo and Dart Sass
+        uses: peaceiris/actions-hugo@v3.3.0
         with:
           hugo-version: '0.173.1'
           extended: true
-      - name: Install Dart Sass
+          dart-sass-version: '1.108.2'
+
+      - name: Check Hugo and Sass
         run: |
-          npm install -g sass
+          hugo version
+          hugo env
           sass --version
+          which sass
+
       - name: Build
-        run: hugo --minify
+        run: hugo --minify --printPathWarnings
+
       - name: Deploy
         uses: peaceiris/actions-gh-pages@v4
         with:
