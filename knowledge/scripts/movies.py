@@ -7,9 +7,9 @@ import io
 import json
 import logging
 import os
+import re
 import sys
 import tempfile
-
 from http.cookiejar import CookieJar
 from pathlib import Path
 from urllib.error import HTTPError, URLError
@@ -233,6 +233,65 @@ def generate(args):
 
 def validate(args):
     logger.info("Validating movies RDF...")
+
+    output = Path(args.output) if args.output else OUTPUT_FILE
+
+    if not output.exists():
+        raise FileNotFoundError(
+            f"Movies RDF file not found: {output}"
+        )
+
+    if output.stat().st_size == 0:
+        raise ValueError("Movies RDF file is empty.")
+
+    content = output.read_text(encoding="utf-8")
+
+    # Check required prefixes.
+    required_prefixes = [
+        "@prefix movies:",
+        "@prefix schema:",
+        "@prefix dcterms:",
+    ]
+
+    for prefix in required_prefixes:
+        if prefix not in content:
+            raise ValueError(f"Missing RDF prefix: {prefix}")
+
+    # Find movie declarations.
+    movie_subjects = re.findall(
+        r"^movies:movie_(\S+) a schema:Movie ;$",
+        content,
+        re.MULTILINE
+    )
+
+    if not movie_subjects:
+        raise ValueError("No movies found in RDF.")
+
+    # Check for duplicate MovieLens identifiers.
+    if len(movie_subjects) != len(set(movie_subjects)):
+        raise ValueError("Duplicate movie identifiers found.")
+
+    # Check that every movie has a dcterms:identifier.
+    movie_blocks = re.split(
+        r"(?=^movies:movie_\S+ a schema:Movie ;$)",
+        content,
+        flags=re.MULTILINE
+    )
+
+    for block in movie_blocks:
+        if not block.startswith("movies:movie_"):
+            continue
+
+        if "dcterms:identifier" not in block:
+            raise ValueError(
+                "Movie without dcterms:identifier found."
+            )
+
+    logger.info(
+        "Successfully validated %d movies in %s",
+        len(movie_subjects),
+        output
+    )
 
 
 def configure_parser(parser):
