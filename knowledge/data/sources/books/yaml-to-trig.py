@@ -6,7 +6,7 @@ import schema_salad.main
 
 from rdflib.graph import Dataset, URIRef, RDF, BNode, Literal, Namespace
 
-BOOKS_FILE='../../_data/books.yml'
+BOOKS_FILE= '../../../../_data/books.yml'
 
 def main():
     yaml = YAML(typ='safe')
