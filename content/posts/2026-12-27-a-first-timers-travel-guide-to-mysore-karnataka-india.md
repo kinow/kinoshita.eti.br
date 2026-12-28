@@ -88,11 +88,15 @@ was a great idea, and I felt at ease after going with him and a few other driver
 is that older rickshaw drivers are more careful, and do not use their phones as much as the younger
 drivers.
 
-On our last days in Mysore, my wife and I calculated on **Uber** the trip to the Bangalore airport,
-and it costs approximately 2000 rupees. While the KSRTC bus costs about 100/300 rupees less.
-So instead of getting a car or rickshaw to the KSRTC booth in central Mysore, and then the KSRTC bus,
-we decided to take the Uber car from our hotel, straight to Bangalore airport. The drive
-is only a bit faster, but it is a lot more convenient [^3].
+On our last days in Mysore, my wife and I calculated on **Uber** [^3] the trip to the Bangalore airport,
+and it costs approximately 2000 rupees. While the KSRTC bus costs about 100/300 rupees less for both of us.
+We thought about getting an Uber from our hotel in Gokulam directly to Bangalore. The app showed a quote
+of around 2000 rupees. Talking with the folks from the Bulbul bookshop, they told us that besides the Uber
+fee, we would also have to pay for a toll, that would be around 700 rupees. Then, reading Reddit and checking
+posts and asking an AI we realised there were several scams with inter-city Uber in India, like people
+asking for more than the toll fee, or a driver or car that doesn't match the one in the app (that actually
+happened to us with a rickshaw). In the end, we asked Raju to drive us to the KSRTC booth in central Mysore,
+and then we took the KSRTC FlyBus to the Bangalore airport.
 
 ## Our hotel
 
