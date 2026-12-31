@@ -28,7 +28,10 @@ html, body {
 */
 body {
   line-height: 1.5;
-  -webkit-font-smoothing: antialiased;
+  font-synthesis: none;
+  font-kerning: normal;
+  text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
 }
 
 /*
@@ -60,6 +63,25 @@ p, h1, h2, h3, h4, h5, h6 {
   isolation: isolate;
 }
 
+/*
+  10. Smooth scrolling
+ */
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
 html {
   --header-background-color: #f7b303;
   --menu-text-color: rgb(34, 34, 34);
@@ -81,7 +103,7 @@ html {
   }
 }
 html {
-  font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
+  font-family: "Bitstream Charter", "Charter", "Palatino Linotype", Palatino, Georgia, "Liberation Serif", serif;
   font-size: 1rem;
   color: var(--foreground-color);
   background-color: var(--background-color);
@@ -95,12 +117,12 @@ html p, html ul, html img {
   line-height: 1.6;
 }
 html p code, html ul code, html img code {
-  background-color: #EEEEEE;
+  background-color: #eeeeee;
   padding: 0 0.2rem;
 }
 html h1, html h2, html h3, html h4, html h5, html h6 {
   margin: 0 0 1rem 0;
-  font-family: "Ubuntu Sans", Ubuntu, "Trebuchet MS", Verdana, sans-serif;
+  font-family: "Ubuntu Sans", "Cantarell", "DejaVu Sans", Ubuntu, "Segoe UI", Arial, sans-serif;
 }
 html figure, html pre {
   margin: 1rem 0;
@@ -119,7 +141,8 @@ header[role=banner] nav#nav {
   display: block;
 }
 header[role=banner] nav#nav ul {
-  font-family: "Ubuntu Sans", Ubuntu, "Trebuchet MS", Verdana, sans-serif;
+  font-family: "Ubuntu Sans", "Cantarell", "DejaVu Sans", Ubuntu, "Segoe UI", Arial, sans-serif;
+  font-size: 1rem;
   list-style: none;
   margin: 0.25rem 0 0 0;
   padding: 0;
@@ -180,7 +203,7 @@ header[role=banner] nav#nav ul li.brand svg {
 
 header {
   background-color: var(--header-background-color);
-  font-family: "Ubuntu Sans", Ubuntu, "Trebuchet MS", Verdana, sans-serif;
+  font-family: "Ubuntu Sans", "Cantarell", "DejaVu Sans", Ubuntu, "Segoe UI", Arial, sans-serif;
   padding: 10px 0 0 0 !important;
   overflow-x: auto;
 }
@@ -189,10 +212,14 @@ header {
  * Original source: https://ryanmulligan.dev/blog/layout-breakouts/
  */
 .content {
-  font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
-  --gap: clamp(1rem, 6vw, 3rem);
+  font-family: "Bitstream Charter", "Charter", "Palatino Linotype", Palatino, Georgia, "Liberation Serif", serif;
+  font-size: 1.125rem;
+  font-kerning: normal;
+  font-optical-sizing: auto;
+  font-variant-ligatures: common-ligatures;
+  --gap: clamp(1rem, 4vw, 3rem);
   --full: minmax(var(--gap), 1fr);
-  --content: min(100ch, 100% - var(--gap) * 2);
+  --content: min(85ch, 100% - var(--gap) * 2);
   --popout: minmax(0, 2rem);
   --feature: minmax(0, 5rem);
   display: grid;
@@ -299,7 +326,7 @@ article.content div.landing-page img#kinow-photo:hover, main.content div.landing
   }
 }
 article.content code, article.content pre, main.content code, main.content pre {
-  font-family: "Ubuntu Sans Mono", "Noto Sans Mono", "Courier New", monospace;
+  font-family: "DejaVu Sans Mono", "Ubuntu Mono", Consolas, Menlo, Monaco, monospace;
   font-size: 0.8rem;
 }
 article.content, main.content {
@@ -320,7 +347,7 @@ article.content .highlight div table tbody tr td:first-of-type pre, main.content
   padding: 0 0.2rem !important;
 }
 article.content .highlight pre, main.content .highlight pre {
-  font-family: "Ubuntu Sans Mono", "Noto Sans Mono", "Courier New", monospace;
+  font-family: "DejaVu Sans Mono", "Ubuntu Mono", Consolas, Menlo, Monaco, monospace;
   font-size: 0.8rem;
   padding: 0 1rem;
   /*overflow-x: scroll;
@@ -408,6 +435,7 @@ article.content aside.links *:nth-child(2), main.content aside.links *:nth-child
  */
 search {
   margin: 0 0 1rem 0;
+  font-family: "Bitstream Charter", "Charter", "Palatino Linotype", Palatino, Georgia, "Liberation Serif", serif;
 }
 search form {
   display: flex;
@@ -422,7 +450,8 @@ search form input {
   padding: 0 0.5rem;
   border: 1px solid #AAAAAA;
   border-right: 0 none;
-  background: var(#f2f0e4);
+  background: var(--background-color);
+  color: var(--foreground-color);
 }
 search form input:focus-visible {
   border: 1px solid #000000;
@@ -430,6 +459,8 @@ search form input:focus-visible {
   outline: none;
 }
 search form button {
+  font-family: "Ubuntu Sans", "Cantarell", "DejaVu Sans", Ubuntu, "Segoe UI", Arial, sans-serif;
+  font-size: 1rem;
   flex-grow: 0.25;
   border-radius: 0 10px 10px 0;
   height: 2rem;
@@ -515,7 +546,7 @@ footer ul#social-media-icons li:not(:last-child) {
   background-color: var(--background-color);
 }
 .admonition .admonition-title {
-  font-family: "Ubuntu Sans", Ubuntu, "Trebuchet MS", Verdana, sans-serif;
+  font-family: "Ubuntu Sans", "Cantarell", "DejaVu Sans", Ubuntu, "Segoe UI", Arial, sans-serif;
   font-weight: bold;
   margin-bottom: 0.5rem;
 }
