@@ -23,7 +23,10 @@ html, body {
 */
 body {
   line-height: 1.5;
-  -webkit-font-smoothing: antialiased;
+  font-synthesis: none;
+  font-kerning: normal;
+  text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
 }
 /*
   6. Improve media defaults
@@ -49,4 +52,24 @@ p, h1, h2, h3, h4, h5, h6 {
 */
 #root, #__next {
   isolation: isolate;
+}
+/*
+  10. Smooth scrolling
+ */
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
