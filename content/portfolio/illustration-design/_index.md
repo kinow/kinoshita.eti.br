@@ -10,7 +10,7 @@ portfolio:
     - name: apache_jena_ui_2022.webp
       caption: Apache Jena new user interface, 2022.
       description: Vue.js, JavaScript, Bootstrap CSS.
-      link: https://x.com/kinow/status/1467622462305161216
+      link: https://web.archive.org/web/20211205223748/https://twitter.com/kinow/status/1467622462305161216
 
     - name: yande_2021.webp
       caption: Yandê artisanal bakery logo, 2021.
