@@ -15,7 +15,7 @@ portfolio:
       caption: Yandê artisanal bakery logo, 2021.
       description: Inkscape.
 
-    - name: apache_opennlp_2017.png
+    - name: apache_opennlp_2017.webp
       caption: Apache OpenNLP new logo, 2017.
       description: Inkscape.
       
