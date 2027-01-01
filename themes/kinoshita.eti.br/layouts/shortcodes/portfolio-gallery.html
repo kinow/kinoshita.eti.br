@@ -4,13 +4,16 @@
 <div class="portfolio">
     <div class="portfolio-gallery">
         {{ range .entries }}
+        {{ $image := printf "%s/%s" $baseurl .name }}
+        {{ $customLink := .link }}
+        {{ $link := $customLink | default $image }}
+        {{ $openNewTab := or (not $customLink) (strings.HasPrefix $link "http") }}
         <figure class="portfolio-item">
-            <a href="{{ $baseurl }}/{{ .name }}"
-               target="_blank"
-               rel="noopener noreferrer">
+            <a href="{{ $link }}"
+               {{ if $openNewTab }}target="_blank" rel="noopener noreferrer" {{ end }}>
                 <img
                         loading="lazy"
-                        src="{{ $baseurl }}/{{ .name }}"
+                        src="{{ $image }}"
                         alt="{{ .caption }}"
                 />
             </a>

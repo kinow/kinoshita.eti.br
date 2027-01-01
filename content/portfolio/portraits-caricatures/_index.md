@@ -30,10 +30,12 @@ portfolio:
     - name: baby_20191230.webp
       caption: Bay, 2019.
       description: Ballpoint.
+      link: /2019/12/30/a-baby.html
 
     - name: hand_charcoal_20191116.webp
       caption: Obāchan's hand, 2019.
       description: Graphite on print paper.
+      link: /2020/03/31/obāchan.html
 ---
 
 I've loved drawing people since early age -- 3yo according to my parents.
